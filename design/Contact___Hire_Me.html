@@ -1,0 +1,552 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Huzaifa Safdar — Contact &amp; Hire Me</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="e3242427478e331f===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-sand': '#faefe6',
+        'near-white': '#fffdfb',
+        'taupe': '#d6c5b4',
+        'taupe-hover': '#cdb9a6',
+        'on-taupe': '#4a382b',
+        'pale-taupe': '#d3c2b2',
+        'brown': '#6b5443',
+        'on-brown': '#fffdfb',
+        'deep-brown': '#4a382b',
+        'clay': '#a8663a',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'icon': '10px',
+        'md': '14px',
+        'tile': '22px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'tile-pad': '32px',
+        'section-y': '96px',
+        'page-x': '24px',
+      },
+      fontFamily: {
+        'display': ['"Anton"', 'sans-serif'],
+        'headline': ['"Anton"', 'sans-serif'],
+        'numeral': ['"Montserrat"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-hero': ['144px', { lineHeight: '144px', letterSpacing: '2px', fontWeight: '400' }],
+        'display-hero-mobile': ['32px', { lineHeight: '36px', letterSpacing: '1px', fontWeight: '400' }],
+        'display-section': ['128px', { lineHeight: '128px', letterSpacing: '2px', fontWeight: '400' }],
+        'display-section-mobile': ['32px', { lineHeight: '36px', letterSpacing: '1px', fontWeight: '400' }],
+        'headline-lg': ['56px', { lineHeight: '62px', letterSpacing: '1px', fontWeight: '400' }],
+        'headline-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '0.5px', fontWeight: '400' }],
+        'headline-md': ['36px', { lineHeight: '40px', letterSpacing: '0.5px', fontWeight: '400' }],
+        'headline-md-mobile': ['28px', { lineHeight: '32px', letterSpacing: '0.5px', fontWeight: '400' }],
+        'numeral-lg': ['64px', { lineHeight: '64px', letterSpacing: '-3px', fontWeight: '800' }],
+        'numeral-lg-mobile': ['32px', { lineHeight: '34px', letterSpacing: '-1.5px', fontWeight: '800' }],
+        'title-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['18px', { lineHeight: '29px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'hover-shift': '200ms',
+        'icon-rotate': '250ms',
+        'magnetic-pull': '180ms',
+      },
+      transitionDelay: {
+        'hover-shift': '0ms',
+        'icon-rotate': '0ms',
+        'magnetic-pull': '0ms',
+      },
+      transitionTimingFunction: {
+        'hover-shift': 'cubic-bezier(0.2, 0, 0, 1)',
+        'icon-rotate': 'cubic-bezier(0.2, 0, 0, 1)',
+        'magnetic-pull': 'ease-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Lato:wght@400;700&amp;family=Montserrat:wght@800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+
+    /* Giant pale taupe section titles */
+    .giant-title {
+      font-size: clamp(2.5rem, 11vw, 9rem);
+      line-height: 0.92;
+      letter-spacing: 0.02em;
+    }
+
+    /* Motion header nav links & scroll progress */
+    .nav-link {
+      position: relative;
+      display: inline-block;
+    }
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: -4px;
+      width: 100%;
+      height: 2px;
+      background-color: #a8663a;
+      transform: scaleX(0);
+      transform-origin: left center;
+      transition: transform 220ms cubic-bezier(0.2, 0, 0, 1);
+    }
+    .nav-link:hover::after,
+    .nav-link:focus-visible::after,
+    .nav-link.is-active::after {
+      transform: scaleX(1);
+    }
+    #site-header {
+      transition: transform 240ms cubic-bezier(0.2, 0, 0, 1), background-color 200ms ease-out;
+    }
+    #site-header.is-hidden {
+      transform: translateY(-100%);
+    }
+
+    /* Footer subtle stream */
+    @keyframes footer-stream {
+      0% { transform: translate3d(0, 0, 0); }
+      100% { transform: translate3d(-50%, 0, 0); }
+    }
+    .footer-stream-track {
+      display: flex;
+      width: max-content;
+      animation: footer-stream 36s linear infinite;
+      will-change: transform;
+    }
+    .footer-stream:hover .footer-stream-track {
+      animation-play-state: paused;
+    }
+
+    /* Custom cursor ring on desktop fine-pointer devices only */
+    #cursor-ring {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 28px;
+      height: 28px;
+      border: 1.5px solid #6b5443;
+      border-radius: 9999px;
+      pointer-events: none;
+      z-index: 60;
+      opacity: 0;
+      transform: translate3d(-50%, -50%, 0);
+      transition: width 160ms ease-out, height 160ms ease-out, border-color 160ms ease-out, opacity 160ms ease-out;
+    }
+    #cursor-ring.is-active {
+      width: 44px;
+      height: 44px;
+      border-color: #a8663a;
+    }
+    @media (pointer: coarse), (prefers-reduced-motion: reduce) {
+      #cursor-ring {
+        display: none !important;
+      }
+    }
+
+    .magnetic-btn {
+      will-change: transform;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .magnetic-btn, #site-header {
+        transform: none !important;
+        transition: none !important;
+      }
+      .footer-stream-track {
+        animation: none !important;
+        flex-wrap: wrap;
+        width: 100%;
+        justify-content: center;
+      }
+      .footer-stream-dup {
+        display: none !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-warm-sand text-deep-brown font-body antialiased selection:bg-clay selection:text-near-white">
+
+  <!-- Custom desktop cursor ring -->
+  <div id="cursor-ring" aria-hidden="true"></div>
+
+  <!-- Motion Header -->
+  <header id="site-header" class="sticky top-0 z-40 w-full bg-warm-sand/95 border-b border-taupe/40">
+    <nav aria-label="Primary navigation" class="max-w-6xl mx-auto px-page-x py-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+      <a href="../huzaifa-ali-portfolio/HuzaifaAliPortfolio.html" class="magnetic-btn font-display text-headline-md-mobile md:text-headline-md text-deep-brown uppercase tracking-wide focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-clay">
+        <span data-design-text-token="headline-md">HS</span>
+      </a>
+      <ul class="flex items-center flex-wrap gap-gutter-md md:gap-gutter-lg">
+        <li>
+          <a href="../huzaifa-ali-portfolio/HuzaifaAliPortfolio.html" class="nav-link font-label text-label-md text-brown hover:text-deep-brown focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-clay">
+            <span data-design-text-token="label-md">Home</span>
+          </a>
+        </li>
+        <li>
+          <a href="../projects/Projects.html" class="nav-link font-label text-label-md text-brown hover:text-deep-brown focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-clay">
+            <span data-design-text-token="label-md">Projects</span>
+          </a>
+        </li>
+        <li>
+          <a href="../work-experience-timeline/WorkExperienceTimeline.html" class="nav-link font-label text-label-md text-brown hover:text-deep-brown focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-clay">
+            <span data-design-text-token="label-md">Experience</span>
+          </a>
+        </li>
+        <li>
+          <a href="../education-certifications/EducationCertifications.html" class="nav-link font-label text-label-md text-brown hover:text-deep-brown focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-clay">
+            <span data-design-text-token="label-md">Education</span>
+          </a>
+        </li>
+        <li>
+          <a href="../contact-hire-me/ContactHireMe.html" aria-current="page" class="nav-link is-active font-label text-label-md text-deep-brown focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-clay">
+            <span data-design-text-token="label-md">Contact</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+    <div class="w-full h-0.5 bg-taupe/40 overflow-hidden" aria-hidden="true">
+      <div id="scroll-progress" class="h-full w-full bg-clay origin-left" style="transform: scaleX(0);"></div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. HERO / INTRO SECTION (Warm Sand) -->
+    <section id="contact-hero" class="relative w-full bg-warm-sand py-section-y overflow-hidden">
+      <div class="max-w-6xl mx-auto px-page-x">
+        <div class="select-none pointer-events-none" aria-hidden="true">
+          <span class="giant-title font-display text-pale-taupe uppercase">CONTACT</span>
+        </div>
+
+        <div class="flex flex-col gap-gutter-md -mt-4 md:-mt-8 relative z-10 max-w-3xl">
+          <h1 class="font-headline text-headline-lg-mobile md:text-headline-lg text-deep-brown uppercase">
+            <span data-design-text-token="headline-lg">Let&#39;s Build Something Useful</span>
+          </h1>
+          <p class="font-body text-body-lg text-brown max-w-prose" data-design-text-token="body-lg">
+            Faisalabad, Pakistan · Seeking a Software Engineering internship at Google and open to AI/ML engineering or full-stack product builds.
+          </p>
+          <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+            <span class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-taupe text-on-taupe font-label text-label-sm" data-design-text-token="label-sm">
+              <span class="w-2 h-2 rounded-full bg-clay shrink-0" aria-hidden="true"></span>
+              Available for Internships &amp; Remote Builds
+            </span>
+            <span class="font-label text-label-sm text-brown" data-design-text-token="label-sm">Typical response within 24 hours</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. CONTACT CHANNELS & HIRE ME FORM (Near White) -->
+    <section id="hire-form-section" aria-labelledby="hire-form-heading" class="w-full bg-near-white py-section-y">
+      <div class="max-w-6xl mx-auto px-page-x grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+        <!-- Left Column: Direct Channels & Roles -->
+        <div class="lg:col-span-5 flex flex-col gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-sm">
+            <h2 id="hire-form-heading" class="font-headline text-headline-md-mobile md:text-headline-md text-deep-brown uppercase" data-design-text-token="headline-md">Direct Channels</h2>
+            <a href="mailto:huzaifasafdar310@gmail.com" class="font-title text-title-sm text-deep-brown underline decoration-clay decoration-2 underline-offset-4 hover:text-brown focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-clay break-all" data-design-text-token="title-sm">huzaifasafdar310@gmail.com</a>
+            <div>
+              <button id="copy-email-btn" type="button" data-email="huzaifasafdar310@gmail.com" class="magnetic-btn inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-taupe text-on-taupe font-label text-label-sm hover:bg-taupe-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-clay transition-colors duration-hover-shift">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">content_copy</span>
+                <span id="copy-email-label" data-design-text-token="label-sm">Copy email</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-gutter-sm">
+            <a href="tel:+923332536123" class="magnetic-btn inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-taupe text-on-taupe font-label text-label-sm hover:bg-taupe-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-clay transition-colors duration-hover-shift">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">call</span>
+              <span data-design-text-token="label-sm">+92 333 2536123</span>
+            </a>
+            <a href="https://github.com/HuzaifaSafdar311" target="_blank" rel="noopener noreferrer" class="magnetic-btn inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-taupe text-on-taupe font-label text-label-sm hover:bg-taupe-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-clay transition-colors duration-hover-shift">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">code</span>
+              <span data-design-text-token="label-sm">GitHub</span>
+            </a>
+            <a href="https://linkedin.com/in/huzaifaali-" target="_blank" rel="noopener noreferrer" class="magnetic-btn inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-taupe text-on-taupe font-label text-label-sm hover:bg-taupe-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-clay transition-colors duration-hover-shift">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">work</span>
+              <span data-design-text-token="label-sm">LinkedIn</span>
+            </a>
+          </div>
+
+          <div class="bg-taupe text-on-taupe rounded-tile p-tile-pad flex flex-col gap-gutter-md">
+            <h3 class="font-headline text-headline-md-mobile md:text-headline-md text-deep-brown uppercase" data-design-text-token="headline-md">How I Can Help</h3>
+            <ol class="flex flex-col gap-gutter-md">
+              <li class="flex items-start gap-gutter-md">
+                <span class="font-numeral text-title-sm text-deep-brown tabular-nums" data-design-text-token="title-sm">01</span>
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-title text-title-sm text-deep-brown" data-design-text-token="title-sm">SWE &amp; AI/ML Internships</span>
+                  <span class="font-body text-body-md text-on-taupe" data-design-text-token="body-md">Production Python, FastAPI, TypeScript, and React delivery with tested releases.</span>
+                </div>
+              </li>
+              <li class="flex items-start gap-gutter-md">
+                <span class="font-numeral text-title-sm text-deep-brown tabular-nums" data-design-text-token="title-sm">02</span>
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-title text-title-sm text-deep-brown" data-design-text-token="title-sm">RAG &amp; Agentic Pipelines</span>
+                  <span class="font-body text-body-md text-on-taupe" data-design-text-token="body-md">Hybrid dense + BM25 search, grounded citations, and multi-stage LLM workflows.</span>
+                </div>
+              </li>
+              <li class="flex items-start gap-gutter-md">
+                <span class="font-numeral text-title-sm text-deep-brown tabular-nums" data-design-text-token="title-sm">03</span>
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-title text-title-sm text-deep-brown" data-design-text-token="title-sm">Full-Stack Web Apps</span>
+                  <span class="font-body text-body-md text-on-taupe" data-design-text-token="body-md">Multi-tenant NestJS, Next.js, Prisma, and async scraping/media automation.</span>
+                </div>
+              </li>
+            </ol>
+          </div>
+        </div>
+
+        <!-- Right Column: Hire Me Inquiry Form -->
+        <form id="hire-me-form" class="lg:col-span-7 bg-taupe text-on-taupe rounded-tile p-tile-pad flex flex-col gap-gutter-lg" novalidate>
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 class="font-headline text-headline-md-mobile md:text-headline-md text-deep-brown uppercase" data-design-text-token="headline-md">Hire Me Inquiry</h2>
+            <p class="font-body text-body-md text-on-taupe" data-design-text-token="body-md">
+              Send your project brief or role details directly to Huzaifa.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-deep-brown" data-design-text-token="label-sm">Your Name</span>
+              <input id="hire-name" type="text" required placeholder="Jane Doe" class="w-full rounded-icon bg-near-white border border-brown/30 px-gutter-md py-gutter-sm font-body text-body-md text-deep-brown placeholder:text-brown/70 focus:outline-2 focus:outline-clay">
+            </label>
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-deep-brown" data-design-text-token="label-sm">Your Email</span>
+              <input id="hire-email" type="email" required placeholder="jane@company.com" class="w-full rounded-icon bg-near-white border border-brown/30 px-gutter-md py-gutter-sm font-body text-body-md text-deep-brown placeholder:text-brown/70 focus:outline-2 focus:outline-clay">
+            </label>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-deep-brown" data-design-text-token="label-sm">Company / Team</span>
+              <input id="hire-company" type="text" placeholder="Optional" class="w-full rounded-icon bg-near-white border border-brown/30 px-gutter-md py-gutter-sm font-body text-body-md text-deep-brown placeholder:text-brown/70 focus:outline-2 focus:outline-clay">
+            </label>
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-deep-brown" data-design-text-token="label-sm">Role or Scope</span>
+              <input id="hire-scope" type="text" placeholder="e.g., SWE Intern / RAG MVP" class="w-full rounded-icon bg-near-white border border-brown/30 px-gutter-md py-gutter-sm font-body text-body-md text-deep-brown placeholder:text-brown/70 focus:outline-2 focus:outline-clay">
+            </label>
+          </div>
+
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm text-deep-brown" data-design-text-token="label-sm">Project Brief or Role Details</span>
+            <textarea id="hire-message" rows="4" required placeholder="Share what you&#39;re building, team context, or next interview steps..." class="w-full rounded-icon bg-near-white border border-brown/30 px-gutter-md py-gutter-sm font-body text-body-md text-deep-brown placeholder:text-brown/70 focus:outline-2 focus:outline-clay"></textarea>
+          </label>
+
+          <div class="flex flex-wrap items-center justify-between gap-gutter-md pt-gutter-xs">
+            <div class="flex flex-wrap items-center gap-gutter-sm">
+              <button type="submit" class="magnetic-btn inline-flex items-center gap-gutter-xs px-gutter-lg py-gutter-md rounded-full bg-brown text-on-brown font-label text-label-md hover:bg-deep-brown focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-clay transition-colors duration-hover-shift">
+                <span class="material-symbols-outlined text-body-lg" aria-hidden="true">send</span>
+                <span data-design-text-token="label-md">Send Inquiry</span>
+              </button>
+              <button id="hire-reset-btn" type="reset" class="px-gutter-lg py-gutter-md rounded-full bg-near-white text-deep-brown font-label text-label-md hover:bg-warm-sand focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-clay transition-colors duration-hover-shift">
+                <span data-design-text-token="label-md">Clear</span>
+              </button>
+            </div>
+            <p id="hire-status" role="status" aria-live="polite" class="font-label text-label-sm text-deep-brown" data-design-text-token="label-sm"></p>
+          </div>
+        </form>
+
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer" class="w-full bg-warm-sand border-t border-taupe/50 overflow-hidden">
+    <div class="footer-stream w-full bg-near-white border-b border-taupe/40 py-gutter-sm" aria-hidden="true">
+      <div class="footer-stream-track items-center gap-gutter-lg">
+        <div class="flex items-center gap-gutter-lg px-gutter-md">
+          <span class="font-label text-label-sm text-brown whitespace-nowrap">Huzaifa Safdar</span>
+          <span class="w-1.5 h-1.5 rounded-full bg-clay shrink-0"></span>
+          <span class="font-label text-label-sm text-brown whitespace-nowrap">Faisalabad, Pakistan</span>
+          <span class="w-1.5 h-1.5 rounded-full bg-clay shrink-0"></span>
+          <span class="font-label text-label-sm text-brown whitespace-nowrap">AI/ML Engineer &amp; Full-Stack Developer</span>
+          <span class="w-1.5 h-1.5 rounded-full bg-clay shrink-0"></span>
+          <span class="font-label text-label-sm text-brown whitespace-nowrap">Seeking SWE Internship at Google</span>
+          <span class="w-1.5 h-1.5 rounded-full bg-clay shrink-0"></span>
+        </div>
+        <div class="footer-stream-dup flex items-center gap-gutter-lg px-gutter-md">
+          <span class="font-label text-label-sm text-brown whitespace-nowrap">Huzaifa Safdar</span>
+          <span class="w-1.5 h-1.5 rounded-full bg-clay shrink-0"></span>
+          <span class="font-label text-label-sm text-brown whitespace-nowrap">Faisalabad, Pakistan</span>
+          <span class="w-1.5 h-1.5 rounded-full bg-clay shrink-0"></span>
+          <span class="font-label text-label-sm text-brown whitespace-nowrap">AI/ML Engineer &amp; Full-Stack Developer</span>
+          <span class="w-1.5 h-1.5 rounded-full bg-clay shrink-0"></span>
+          <span class="font-label text-label-sm text-brown whitespace-nowrap">Seeking SWE Internship at Google</span>
+          <span class="w-1.5 h-1.5 rounded-full bg-clay shrink-0"></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="max-w-6xl mx-auto px-page-x py-gutter-lg flex flex-wrap items-center justify-between gap-gutter-md">
+      <p class="font-body text-label-md text-brown" data-design-text-token="label-md">Huzaifa Safdar · Faisalabad, Pakistan</p>
+      <a href="#contact-hero" class="magnetic-btn group inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-taupe text-on-taupe font-label text-label-sm hover:bg-taupe-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-clay transition-colors duration-hover-shift">
+        <span data-design-text-token="label-sm">Back to top</span>
+        <span class="material-symbols-outlined text-body-md group-hover:-translate-y-0.5 transition-transform duration-hover-shift" aria-hidden="true">arrow_upward</span>
+      </a>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var prefersReducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var isCoarsePointer = window.matchMedia && window.matchMedia('(pointer: coarse)').matches;
+
+      // 1. Custom desktop cursor ring
+      var cursorRing = document.getElementById('cursor-ring');
+      if (cursorRing && !prefersReducedMotion && !isCoarsePointer) {
+        var cx = -100, cy = -100;
+        var tx = -100, ty = -100;
+        var ringVisible = false;
+
+        document.addEventListener('mousemove', function (e) {
+          tx = e.clientX;
+          ty = e.clientY;
+          if (!ringVisible) {
+            cx = tx;
+            cy = ty;
+            ringVisible = true;
+            cursorRing.style.opacity = '1';
+          }
+          var target = e.target;
+          var isInteractive = target && target.closest && target.closest('a, button, input, textarea');
+          cursorRing.classList.toggle('is-active', Boolean(isInteractive));
+        }, { passive: true });
+
+        document.addEventListener('mouseleave', function () {
+          ringVisible = false;
+          cursorRing.style.opacity = '0';
+        });
+
+        function tickCursor() {
+          cx += (tx - cx) * 0.22;
+          cy += (ty - cy) * 0.22;
+          cursorRing.style.transform = 'translate3d(' + (cx - cursorRing.offsetWidth / 2) + 'px, ' + (cy - cursorRing.offsetHeight / 2) + 'px, 0)';
+          requestAnimationFrame(tickCursor);
+        }
+        requestAnimationFrame(tickCursor);
+      }
+
+      // 2. Magnetic buttons
+      if (!prefersReducedMotion && !isCoarsePointer) {
+        document.querySelectorAll('.magnetic-btn').forEach(function (btn) {
+          btn.addEventListener('mousemove', function (e) {
+            var rect = btn.getBoundingClientRect();
+            var dx = (e.clientX - (rect.left + rect.width / 2)) * 0.22;
+            var dy = (e.clientY - (rect.top + rect.height / 2)) * 0.22;
+            btn.style.transform = 'translate3d(' + dx.toFixed(1) + 'px, ' + dy.toFixed(1) + 'px, 0)';
+          });
+          btn.addEventListener('mouseleave', function () {
+            btn.style.transform = 'translate3d(0, 0, 0)';
+          });
+        });
+      }
+
+      // 3. Motion header scroll progress & hide/reveal
+      var headerEl = document.getElementById('site-header');
+      var progressEl = document.getElementById('scroll-progress');
+      var lastScrollY = window.scrollY || 0;
+
+      function updateHeaderScroll() {
+        var currentY = window.scrollY || 0;
+        var maxScroll = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+        var ratio = Math.min(1, Math.max(0, currentY / maxScroll));
+        if (progressEl) {
+          progressEl.style.transform = 'scaleX(' + ratio.toFixed(4) + ')';
+        }
+        if (headerEl && !prefersReducedMotion) {
+          if (currentY > 120 && currentY > lastScrollY + 6) {
+            headerEl.classList.add('is-hidden');
+          } else if (currentY < lastScrollY - 4 || currentY <= 120) {
+            headerEl.classList.remove('is-hidden');
+          }
+        }
+        lastScrollY = currentY;
+      }
+      window.addEventListener('scroll', updateHeaderScroll, { passive: true });
+      updateHeaderScroll();
+
+      // 4. Copy email button
+      var copyBtn = document.getElementById('copy-email-btn');
+      var copyLabel = document.getElementById('copy-email-label');
+      if (copyBtn && copyLabel) {
+        copyBtn.addEventListener('click', function () {
+          var email = copyBtn.getAttribute('data-email') || '';
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(email).catch(function () {});
+          }
+          copyLabel.textContent = 'Copied';
+          setTimeout(function () {
+            copyLabel.textContent = 'Copy email';
+          }, 1800);
+        });
+      }
+
+      // 5. Hire Me Form submission
+      var hireForm = document.getElementById('hire-me-form');
+      var hireStatus = document.getElementById('hire-status');
+      if (hireForm && hireStatus) {
+        hireForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          var nameVal = (document.getElementById('hire-name').value || '').trim();
+          var emailVal = (document.getElementById('hire-email').value || '').trim();
+          var companyVal = (document.getElementById('hire-company').value || '').trim();
+          var scopeVal = (document.getElementById('hire-scope').value || '').trim();
+          var msgVal = (document.getElementById('hire-message').value || '').trim();
+          if (!nameVal || !emailVal || !msgVal) {
+            hireStatus.textContent = 'Please enter your name, email, and project or role brief.';
+            return;
+          }
+          var subject = encodeURIComponent('Portfolio inquiry from ' + nameVal);
+          var lines = [
+            'Name: ' + nameVal,
+            'Email: ' + emailVal
+          ];
+          if (companyVal) lines.push('Company: ' + companyVal);
+          if (scopeVal) lines.push('Role / Scope: ' + scopeVal);
+          lines.push('', msgVal);
+          hireStatus.textContent = 'Drafted! Opening your email client.';
+          window.location.href = 'mailto:huzaifasafdar310@gmail.com?subject=' + subject + '&body=' + encodeURIComponent(lines.join('\n'));
+        });
+
+        hireForm.addEventListener('reset', function () {
+          hireStatus.textContent = '';
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

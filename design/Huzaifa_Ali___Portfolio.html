@@ -1,0 +1,886 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Huzaifa Safdar — AI/ML Engineer &amp; Full-Stack Developer</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="e3242427478e331f===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-sand': '#faefe6',
+        'near-white': '#fffdfb',
+        'taupe': '#d6c5b4',
+        'taupe-hover': '#cdb9a6',
+        'on-taupe': '#4a382b',
+        'pale-taupe': '#d3c2b2',
+        'brown': '#6b5443',
+        'on-brown': '#fffdfb',
+        'deep-brown': '#4a382b',
+        'clay': '#a8663a',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'icon': '10px',
+        'md': '14px',
+        'tile': '22px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'tile-pad': '32px',
+        'section-y': '96px',
+        'page-x': '24px',
+      },
+      fontFamily: {
+        'display': ['"Anton"', 'sans-serif'],
+        'headline': ['"Anton"', 'sans-serif'],
+        'numeral': ['"Montserrat"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-hero': ['144px', { lineHeight: '144px', letterSpacing: '2px', fontWeight: '400' }],
+        'display-hero-mobile': ['32px', { lineHeight: '36px', letterSpacing: '1px', fontWeight: '400' }],
+        'display-section': ['128px', { lineHeight: '128px', letterSpacing: '2px', fontWeight: '400' }],
+        'display-section-mobile': ['32px', { lineHeight: '36px', letterSpacing: '1px', fontWeight: '400' }],
+        'headline-lg': ['56px', { lineHeight: '62px', letterSpacing: '1px', fontWeight: '400' }],
+        'headline-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '0.5px', fontWeight: '400' }],
+        'headline-md': ['36px', { lineHeight: '40px', letterSpacing: '0.5px', fontWeight: '400' }],
+        'headline-md-mobile': ['28px', { lineHeight: '32px', letterSpacing: '0.5px', fontWeight: '400' }],
+        'numeral-lg': ['64px', { lineHeight: '64px', letterSpacing: '-3px', fontWeight: '800' }],
+        'numeral-lg-mobile': ['32px', { lineHeight: '34px', letterSpacing: '-1.5px', fontWeight: '800' }],
+        'title-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['18px', { lineHeight: '29px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'hover-shift': '200ms',
+        'icon-rotate': '250ms',
+        'magnetic-pull': '180ms',
+      },
+      transitionDelay: {
+        'hover-shift': '0ms',
+        'icon-rotate': '0ms',
+        'magnetic-pull': '0ms',
+      },
+      transitionTimingFunction: {
+        'hover-shift': 'cubic-bezier(0.2, 0, 0, 1)',
+        'icon-rotate': 'cubic-bezier(0.2, 0, 0, 1)',
+        'magnetic-pull': 'ease-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Lato:wght@400;700&amp;family=Montserrat:wght@800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+
+    /* Giant pale taupe section titles */
+    .giant-title {
+      font-size: clamp(2.5rem, 11vw, 9rem);
+      line-height: 0.92;
+      letter-spacing: 0.02em;
+    }
+
+    /* Vertical SERVICES title on desktop, horizontal on mobile */
+    @media (min-width: 1024px) {
+      .services-vertical {
+        writing-mode: vertical-rl;
+        text-orientation: mixed;
+      }
+    }
+
+    /* Drag scroller without visible scrollbar */
+    .drag-scroller {
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+      cursor: grab;
+    }
+    .drag-scroller::-webkit-scrollbar {
+      display: none;
+    }
+    .drag-scroller.is-dragging {
+      cursor: grabbing;
+      user-select: none;
+    }
+
+    /* Motion header nav links & scroll progress */
+    .nav-link {
+      position: relative;
+      display: inline-block;
+    }
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: -4px;
+      width: 100%;
+      height: 2px;
+      background-color: #a8663a;
+      transform: scaleX(0);
+      transform-origin: left center;
+      transition: transform 220ms cubic-bezier(0.2, 0, 0, 1);
+    }
+    .nav-link:hover::after,
+    .nav-link:focus-visible::after {
+      transform: scaleX(1);
+    }
+    #site-header {
+      transition: transform 240ms cubic-bezier(0.2, 0, 0, 1), background-color 200ms ease-out;
+    }
+    #site-header.is-hidden {
+      transform: translateY(-100%);
+    }
+
+    /* Horizontal Skills Stream */
+    @keyframes skills-stream {
+      0% { transform: translate3d(0, 0, 0); }
+      100% { transform: translate3d(-50%, 0, 0); }
+    }
+    .skills-marquee {
+      overflow: hidden;
+    }
+    .skills-marquee-track {
+      display: flex;
+      width: max-content;
+      animation: skills-stream 28s linear infinite;
+      will-change: transform;
+    }
+    .skills-marquee:hover .skills-marquee-track,
+    .skills-marquee:focus-within .skills-marquee-track {
+      animation-play-state: paused;
+    }
+
+    /* Footer subtle stream */
+    @keyframes footer-stream {
+      0% { transform: translate3d(0, 0, 0); }
+      100% { transform: translate3d(-50%, 0, 0); }
+    }
+    .footer-stream-track {
+      display: flex;
+      width: max-content;
+      animation: footer-stream 36s linear infinite;
+      will-change: transform;
+    }
+    .footer-stream:hover .footer-stream-track {
+      animation-play-state: paused;
+    }
+
+    /* Custom cursor ring on desktop fine-pointer devices only */
+    #cursor-ring {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 28px;
+      height: 28px;
+      border: 1.5px solid #6b5443;
+      border-radius: 9999px;
+      pointer-events: none;
+      z-index: 60;
+      opacity: 0;
+      transform: translate3d(-50%, -50%, 0);
+      transition: width 160ms ease-out, height 160ms ease-out, border-color 160ms ease-out, opacity 160ms ease-out;
+    }
+    #cursor-ring.is-active {
+      width: 44px;
+      height: 44px;
+      border-color: #a8663a;
+    }
+    @media (pointer: coarse), (prefers-reduced-motion: reduce) {
+      #cursor-ring {
+        display: none !important;
+      }
+    }
+
+    /* 3D card tilt and tile drift hardware acceleration */
+    .tilt-card, .drift-tile, .magnetic-btn {
+      will-change: transform;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .tilt-card, .drift-tile, .magnetic-btn, #site-header {
+        transform: none !important;
+        transition: none !important;
+      }
+      .skills-marquee-track, .footer-stream-track {
+        animation: none !important;
+        flex-wrap: wrap;
+        width: 100%;
+        justify-content: center;
+      }
+      .skills-marquee-dup, .footer-stream-dup {
+        display: none !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-warm-sand text-deep-brown font-body antialiased selection:bg-clay selection:text-near-white">
+
+  <!-- Custom desktop cursor ring -->
+  <div id="cursor-ring" aria-hidden="true"></div>
+
+  <!-- Motion Header -->
+  <header id="site-header" class="sticky top-0 z-40 w-full bg-warm-sand/95 border-b border-taupe/40">
+    <nav aria-label="Primary navigation" class="max-w-6xl mx-auto px-page-x py-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+      <a href="../huzaifa-ali-portfolio/HuzaifaAliPortfolio.html" class="magnetic-btn font-display text-headline-md-mobile md:text-headline-md text-deep-brown uppercase tracking-wide focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-clay">
+        <span data-design-text-token="headline-md">HS</span>
+      </a>
+      <ul class="flex items-center flex-wrap gap-gutter-md md:gap-gutter-lg">
+        <li>
+          <a href="../huzaifa-ali-portfolio/HuzaifaAliPortfolio.html" aria-current="page" class="nav-link is-active font-label text-label-md text-deep-brown focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-clay">
+            <span data-design-text-token="label-md">Home</span>
+          </a>
+        </li>
+        <li>
+          <a href="../projects/Projects.html" class="nav-link font-label text-label-md text-brown hover:text-deep-brown focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-clay">
+            <span data-design-text-token="label-md">Projects</span>
+          </a>
+        </li>
+        <li>
+          <a href="../work-experience-timeline/WorkExperienceTimeline.html" class="nav-link font-label text-label-md text-brown hover:text-deep-brown focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-clay">
+            <span data-design-text-token="label-md">Experience</span>
+          </a>
+        </li>
+        <li>
+          <a href="../education-certifications/EducationCertifications.html" class="nav-link font-label text-label-md text-brown hover:text-deep-brown focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-clay">
+            <span data-design-text-token="label-md">Education</span>
+          </a>
+        </li>
+        <li>
+          <a href="../contact-hire-me/ContactHireMe.html" class="nav-link font-label text-label-md text-brown hover:text-deep-brown focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-clay">
+            <span data-design-text-token="label-md">Contact</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+    <div class="w-full h-0.5 bg-taupe/40 overflow-hidden" aria-hidden="true">
+      <div id="scroll-progress" class="h-full w-full bg-clay origin-left" style="transform: scaleX(0);"></div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. HERO SECTION (Warm Sand) -->
+    <section id="hero" class="relative w-full bg-warm-sand overflow-hidden py-section-y">
+      <div class="max-w-6xl mx-auto px-page-x relative min-h-[380px] md:min-h-[440px] flex flex-col items-center justify-center text-center">
+
+        <!-- Giant condensed name -->
+        <div class="w-full flex items-center justify-center pointer-events-none select-none z-0" aria-hidden="true">
+          <span class="giant-title font-display text-pale-taupe uppercase whitespace-nowrap">HUZAIFA SAFDAR</span>
+        </div>
+
+        <!-- Clear 10-second value proposition -->
+        <div class="relative z-20 max-w-2xl mx-auto flex flex-col items-center gap-gutter-md -mt-4 md:-mt-8">
+          <h1 class="font-headline text-headline-lg-mobile md:text-headline-lg text-deep-brown uppercase text-balance">
+            <span data-design-text-token="headline-lg">AI/ML Engineer &amp; Full-Stack Developer</span>
+          </h1>
+          <p class="font-body text-body-lg text-brown max-w-prose text-pretty">
+            <span data-design-text-token="body-lg">Shipping LLM-powered systems—RAG, agentic backends, async data pipelines, and computer vision—with Python, FastAPI, and React. Seeking a Software Engineering internship at Google.</span>
+          </p>
+          <div class="flex flex-wrap items-center justify-center gap-gutter-md mt-gutter-sm">
+            <!-- COMPONENT: button-primary -->
+            <a href="../projects/Projects.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="magnetic-btn inline-flex items-center justify-center px-gutter-lg py-gutter-md rounded-full bg-brown text-on-brown font-label text-label-md hover:bg-deep-brown focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-clay transition-colors duration-hover-shift ease-hover-shift">
+              <span data-design-text-token="label-md">See projects</span>
+            </a>
+
+            <!-- COMPONENT: button-secondary -->
+            <a href="../contact-hire-me/ContactHireMe.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="magnetic-btn inline-flex items-center justify-center px-gutter-lg py-gutter-md rounded-full bg-taupe text-on-taupe font-label text-label-md hover:bg-taupe-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-clay transition-colors duration-hover-shift ease-hover-shift">
+              <span data-design-text-token="label-md">Get in touch</span>
+            </a>
+
+            <button type="button" data-open-resume class="magnetic-btn inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-gutter-md rounded-full bg-near-white border border-taupe text-deep-brown font-label text-label-md hover:bg-taupe-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-clay transition-colors duration-hover-shift ease-hover-shift">
+              <span class="material-symbols-outlined text-body-lg" aria-hidden="true">description</span>
+              <span data-design-text-token="label-md">View Resume</span>
+            </button>
+          </div>
+
+          <!-- Quick measurable proof strip -->
+          <dl class="mt-gutter-lg pt-gutter-lg border-t border-taupe/70 grid grid-cols-3 gap-gutter-md sm:gap-gutter-xl w-full max-w-xl">
+            <div class="flex flex-col items-center gap-gutter-xs">
+              <dt class="font-label text-label-sm text-brown" data-design-text-token="label-sm">Statutes</dt>
+              <dd class="font-title text-title-sm text-deep-brown tabular-nums" data-design-text-token="title-sm">3,800+</dd>
+            </div>
+            <div class="flex flex-col items-center gap-gutter-xs">
+              <dt class="font-label text-label-sm text-brown" data-design-text-token="label-sm">RAG chunks</dt>
+              <dd class="font-title text-title-sm text-deep-brown tabular-nums" data-design-text-token="title-sm">118,000+</dd>
+            </div>
+            <div class="flex flex-col items-center gap-gutter-xs">
+              <dt class="font-label text-label-sm text-brown" data-design-text-token="label-sm">Async crawl</dt>
+              <dd class="font-title text-title-sm text-deep-brown tabular-nums" data-design-text-token="title-sm">24 boards</dd>
+            </div>
+          </dl>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- HORIZONTAL MOVING SKILLS STREAM BAR -->
+    <section aria-label="Core stack stream" class="skills-marquee w-full bg-taupe border-y border-brown/20 py-gutter-md">
+      <div class="skills-marquee-track items-center gap-gutter-lg">
+        <div class="flex items-center gap-gutter-lg px-gutter-md">
+          <span class="font-headline text-headline-md-mobile md:text-headline-md text-deep-brown uppercase whitespace-nowrap" data-design-text-token="headline-md">Python</span>
+          <span class="w-2 h-2 rounded-full bg-clay shrink-0" aria-hidden="true"></span>
+          <span class="font-headline text-headline-md-mobile md:text-headline-md text-deep-brown uppercase whitespace-nowrap" data-design-text-token="headline-md">TypeScript</span>
+          <span class="w-2 h-2 rounded-full bg-clay shrink-0" aria-hidden="true"></span>
+          <span class="font-headline text-headline-md-mobile md:text-headline-md text-deep-brown uppercase whitespace-nowrap" data-design-text-token="headline-md">FastAPI</span>
+          <span class="w-2 h-2 rounded-full bg-clay shrink-0" aria-hidden="true"></span>
+          <span class="font-headline text-headline-md-mobile md:text-headline-md text-deep-brown uppercase whitespace-nowrap" data-design-text-token="headline-md">React</span>
+          <span class="w-2 h-2 rounded-full bg-clay shrink-0" aria-hidden="true"></span>
+          <span class="font-headline text-headline-md-mobile md:text-headline-md text-deep-brown uppercase whitespace-nowrap" data-design-text-token="headline-md">Next.js</span>
+          <span class="w-2 h-2 rounded-full bg-clay shrink-0" aria-hidden="true"></span>
+          <span class="font-headline text-headline-md-mobile md:text-headline-md text-deep-brown uppercase whitespace-nowrap" data-design-text-token="headline-md">PyTorch</span>
+          <span class="w-2 h-2 rounded-full bg-clay shrink-0" aria-hidden="true"></span>
+          <span class="font-headline text-headline-md-mobile md:text-headline-md text-deep-brown uppercase whitespace-nowrap" data-design-text-token="headline-md">Transformers</span>
+          <span class="w-2 h-2 rounded-full bg-clay shrink-0" aria-hidden="true"></span>
+          <span class="font-headline text-headline-md-mobile md:text-headline-md text-deep-brown uppercase whitespace-nowrap" data-design-text-token="headline-md">Groq</span>
+          <span class="w-2 h-2 rounded-full bg-clay shrink-0" aria-hidden="true"></span>
+          <span class="font-headline text-headline-md-mobile md:text-headline-md text-deep-brown uppercase whitespace-nowrap" data-design-text-token="headline-md">Claude</span>
+          <span class="w-2 h-2 rounded-full bg-clay shrink-0" aria-hidden="true"></span>
+          <span class="font-headline text-headline-md-mobile md:text-headline-md text-deep-brown uppercase whitespace-nowrap" data-design-text-token="headline-md">Gemini</span>
+          <span class="w-2 h-2 rounded-full bg-clay shrink-0" aria-hidden="true"></span>
+          <span class="font-headline text-headline-md-mobile md:text-headline-md text-deep-brown uppercase whitespace-nowrap" data-design-text-token="headline-md">YOLOv8</span>
+          <span class="w-2 h-2 rounded-full bg-clay shrink-0" aria-hidden="true"></span>
+          <span class="font-headline text-headline-md-mobile md:text-headline-md text-deep-brown uppercase whitespace-nowrap" data-design-text-token="headline-md">OpenCV</span>
+          <span class="w-2 h-2 rounded-full bg-clay shrink-0" aria-hidden="true"></span>
+          <span class="font-headline text-headline-md-mobile md:text-headline-md text-deep-brown uppercase whitespace-nowrap" data-design-text-token="headline-md">Docker</span>
+          <span class="w-2 h-2 rounded-full bg-clay shrink-0" aria-hidden="true"></span>
+          <span class="font-headline text-headline-md-mobile md:text-headline-md text-deep-brown uppercase whitespace-nowrap" data-design-text-token="headline-md">SQLite FTS5</span>
+          <span class="w-2 h-2 rounded-full bg-clay shrink-0" aria-hidden="true"></span>
+        </div>
+        <div class="skills-marquee-dup flex items-center gap-gutter-lg px-gutter-md" aria-hidden="true">
+          <span class="font-headline text-headline-md-mobile md:text-headline-md text-deep-brown uppercase whitespace-nowrap">Python</span>
+          <span class="w-2 h-2 rounded-full bg-clay shrink-0"></span>
+          <span class="font-headline text-headline-md-mobile md:text-headline-md text-deep-brown uppercase whitespace-nowrap">TypeScript</span>
+          <span class="w-2 h-2 rounded-full bg-clay shrink-0"></span>
+          <span class="font-headline text-headline-md-mobile md:text-headline-md text-deep-brown uppercase whitespace-nowrap">FastAPI</span>
+          <span class="w-2 h-2 rounded-full bg-clay shrink-0"></span>
+          <span class="font-headline text-headline-md-mobile md:text-headline-md text-deep-brown uppercase whitespace-nowrap">React</span>
+          <span class="w-2 h-2 rounded-full bg-clay shrink-0"></span>
+          <span class="font-headline text-headline-md-mobile md:text-headline-md text-deep-brown uppercase whitespace-nowrap">Next.js</span>
+          <span class="w-2 h-2 rounded-full bg-clay shrink-0"></span>
+          <span class="font-headline text-headline-md-mobile md:text-headline-md text-deep-brown uppercase whitespace-nowrap">PyTorch</span>
+          <span class="w-2 h-2 rounded-full bg-clay shrink-0"></span>
+          <span class="font-headline text-headline-md-mobile md:text-headline-md text-deep-brown uppercase whitespace-nowrap">Transformers</span>
+          <span class="w-2 h-2 rounded-full bg-clay shrink-0"></span>
+          <span class="font-headline text-headline-md-mobile md:text-headline-md text-deep-brown uppercase whitespace-nowrap">Groq</span>
+          <span class="w-2 h-2 rounded-full bg-clay shrink-0"></span>
+          <span class="font-headline text-headline-md-mobile md:text-headline-md text-deep-brown uppercase whitespace-nowrap">Claude</span>
+          <span class="w-2 h-2 rounded-full bg-clay shrink-0"></span>
+          <span class="font-headline text-headline-md-mobile md:text-headline-md text-deep-brown uppercase whitespace-nowrap">Gemini</span>
+          <span class="w-2 h-2 rounded-full bg-clay shrink-0"></span>
+          <span class="font-headline text-headline-md-mobile md:text-headline-md text-deep-brown uppercase whitespace-nowrap">YOLOv8</span>
+          <span class="w-2 h-2 rounded-full bg-clay shrink-0"></span>
+          <span class="font-headline text-headline-md-mobile md:text-headline-md text-deep-brown uppercase whitespace-nowrap">OpenCV</span>
+          <span class="w-2 h-2 rounded-full bg-clay shrink-0"></span>
+          <span class="font-headline text-headline-md-mobile md:text-headline-md text-deep-brown uppercase whitespace-nowrap">Docker</span>
+          <span class="w-2 h-2 rounded-full bg-clay shrink-0"></span>
+          <span class="font-headline text-headline-md-mobile md:text-headline-md text-deep-brown uppercase whitespace-nowrap">SQLite FTS5</span>
+          <span class="w-2 h-2 rounded-full bg-clay shrink-0"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. SERVICES SECTION (Near White) -->
+    <section id="services" aria-labelledby="services-heading" class="w-full bg-near-white py-section-y">
+      <div class="max-w-6xl mx-auto px-page-x">
+        <h2 id="services-heading" class="sr-only">Services</h2>
+
+        <div class="flex flex-col lg:flex-row items-stretch gap-gutter-lg">
+          <!-- Mobile horizontal SERVICES title / Desktop vertical-rl SERVICES title on right -->
+          <div class="order-1 lg:order-2 flex items-center justify-start lg:justify-center select-none" aria-hidden="true">
+            <span class="services-vertical giant-title font-display text-pale-taupe uppercase leading-none">SERVICES</span>
+          </div>
+
+          <!-- Bento Grid of Taupe Tiles -->
+          <div class="order-2 lg:order-1 flex-1 grid grid-cols-1 lg:grid-cols-2 gap-gutter-lg">
+
+            <!-- Large Left Tile: AI/ML -->
+            <!-- COMPONENT: card-interactive -->
+            <a href="../projects/Projects.html?category=ai-ml" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="drift-tile group lg:row-span-2 min-h-[280px] lg:min-h-[420px] bg-taupe text-on-taupe rounded-tile p-tile-pad flex flex-col justify-between gap-gutter-xl hover:bg-taupe-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-clay transition-colors duration-hover-shift ease-hover-shift">
+              <div class="flex flex-col gap-gutter-md">
+                <h3 class="font-headline text-headline-lg-mobile md:text-headline-lg text-deep-brown uppercase" data-design-text-token="headline-lg">AI / ML</h3>
+                <p class="font-body text-body-md text-on-taupe max-w-prose" data-design-text-token="body-md">
+                  Hybrid RAG retrieval, agentic AI workflows, RLHF reward modeling, and computer vision pipelines with PyTorch, HuggingFace Transformers, YOLOv8, OpenCV, Groq, Claude, and Gemini.
+                </p>
+              </div>
+              <div class="flex items-end justify-between gap-gutter-md">
+                <span class="font-label text-label-md text-deep-brown underline decoration-clay decoration-2 underline-offset-4" data-design-text-token="label-md">Check Projects</span>
+                <span class="inline-flex items-center justify-center w-11 h-11 rounded-icon bg-brown text-on-brown group-hover:rotate-45 transition-transform duration-icon-rotate ease-icon-rotate" aria-hidden="true">
+                  <span class="material-symbols-outlined text-title-sm">arrow_outward</span>
+                </span>
+              </div>
+            </a>
+
+            <!-- Top Right Tile: Full Stack Development -->
+            <a href="../projects/Projects.html?category=full-stack" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="drift-tile group min-h-[200px] bg-taupe text-on-taupe rounded-tile p-tile-pad flex flex-col justify-between gap-gutter-lg hover:bg-taupe-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-clay transition-colors duration-hover-shift ease-hover-shift">
+              <div class="flex flex-col gap-gutter-sm">
+                <h3 class="font-headline text-headline-md-mobile md:text-headline-md text-deep-brown uppercase" data-design-text-token="headline-md">Full stack development</h3>
+                <p class="font-body text-body-md text-on-taupe max-w-prose" data-design-text-token="body-md">
+                  Production backends and typed web interfaces built with FastAPI, NestJS, Prisma, React, and Next.js.
+                </p>
+              </div>
+              <div class="flex items-end justify-between gap-gutter-md">
+                <span class="font-label text-label-md text-deep-brown underline decoration-clay decoration-2 underline-offset-4" data-design-text-token="label-md">Check Projects</span>
+                <span class="inline-flex items-center justify-center w-11 h-11 rounded-icon bg-brown text-on-brown group-hover:rotate-45 transition-transform duration-icon-rotate ease-icon-rotate" aria-hidden="true">
+                  <span class="material-symbols-outlined text-title-sm">arrow_outward</span>
+                </span>
+              </div>
+            </a>
+
+            <!-- Bottom Right Tile: Async Data & Automation -->
+            <a href="../projects/Projects.html?category=pipelines" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="drift-tile group min-h-[200px] bg-taupe text-on-taupe rounded-tile p-tile-pad flex flex-col justify-between gap-gutter-lg hover:bg-taupe-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-clay transition-colors duration-hover-shift ease-hover-shift">
+              <div class="flex flex-col gap-gutter-sm">
+                <h3 class="font-headline text-headline-md-mobile md:text-headline-md text-deep-brown uppercase" data-design-text-token="headline-md">Async pipelines &amp; tools</h3>
+                <p class="font-body text-body-md text-on-taupe max-w-prose" data-design-text-token="body-md">
+                  High-throughput crawling, Celery/Redis workers, FFmpeg media automation, and Chrome Extensions.
+                </p>
+              </div>
+              <div class="flex items-end justify-between gap-gutter-md">
+                <span class="font-label text-label-md text-deep-brown underline decoration-clay decoration-2 underline-offset-4" data-design-text-token="label-md">Check Projects</span>
+                <span class="inline-flex items-center justify-center w-11 h-11 rounded-icon bg-brown text-on-brown group-hover:rotate-45 transition-transform duration-icon-rotate ease-icon-rotate" aria-hidden="true">
+                  <span class="material-symbols-outlined text-title-sm">arrow_outward</span>
+                </span>
+              </div>
+            </a>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. PORTFOLIO DIRECTORY SECTION (Warm Sand — Links to Dedicated Pages) -->
+    <section id="directory" aria-labelledby="directory-heading" class="w-full bg-warm-sand py-section-y">
+      <div class="max-w-6xl mx-auto px-page-x">
+        <div class="select-none pointer-events-none" aria-hidden="true">
+          <span class="giant-title font-display text-pale-taupe uppercase">EXPLORE</span>
+        </div>
+        <div class="-mt-6 md:-mt-10 relative z-10 mb-gutter-xl">
+          <h2 id="directory-heading" class="font-headline text-headline-lg-mobile md:text-headline-lg text-deep-brown uppercase">
+            <span data-design-text-token="headline-lg">Dedicated Pages</span>
+          </h2>
+          <p class="font-body text-body-md text-brown max-w-prose mt-gutter-xs" data-design-text-token="body-md">
+            Every part of the portfolio lives on its own page for fast reading. Jump straight to what you need.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+          <a href="../projects/Projects.html" class="drift-tile group bg-taupe text-on-taupe rounded-tile p-tile-pad flex flex-col justify-between gap-gutter-lg hover:bg-taupe-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-clay transition-colors duration-hover-shift ease-hover-shift">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="font-numeral text-numeral-lg-mobile md:text-numeral-lg text-brown tabular-nums" data-design-text-token="numeral-lg">01</span>
+              <h3 class="font-headline text-headline-md-mobile md:text-headline-md text-deep-brown uppercase" data-design-text-token="headline-md">Projects &amp; Case Studies</h3>
+              <p class="font-body text-body-md text-on-taupe max-w-prose" data-design-text-token="body-md">
+                Filterable showcase of 6 shipped systems—Qanoon Saathi, PrefLearn, NexERP, ClipForge, JobFinder v3.0, and Infographic Gen—with architecture details.
+              </p>
+            </div>
+            <div class="flex items-end justify-between gap-gutter-md">
+              <span class="font-label text-label-md text-deep-brown underline decoration-clay decoration-2 underline-offset-4" data-design-text-token="label-md">Open Projects</span>
+              <span class="inline-flex items-center justify-center w-11 h-11 rounded-icon bg-brown text-on-brown group-hover:rotate-45 transition-transform duration-icon-rotate ease-icon-rotate" aria-hidden="true">
+                <span class="material-symbols-outlined text-title-sm">arrow_outward</span>
+              </span>
+            </div>
+          </a>
+
+          <a href="../work-experience-timeline/WorkExperienceTimeline.html" class="drift-tile group bg-taupe text-on-taupe rounded-tile p-tile-pad flex flex-col justify-between gap-gutter-lg hover:bg-taupe-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-clay transition-colors duration-hover-shift ease-hover-shift">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="font-numeral text-numeral-lg-mobile md:text-numeral-lg text-brown tabular-nums" data-design-text-token="numeral-lg">02</span>
+              <h3 class="font-headline text-headline-md-mobile md:text-headline-md text-deep-brown uppercase" data-design-text-token="headline-md">Work Experience Timeline</h3>
+              <p class="font-body text-body-md text-on-taupe max-w-prose" data-design-text-token="body-md">
+                Chronological roles at Tech Soul AI and DecodeLabs with measurable shipping outcomes and full-stack delivery notes.
+              </p>
+            </div>
+            <div class="flex items-end justify-between gap-gutter-md">
+              <span class="font-label text-label-md text-deep-brown underline decoration-clay decoration-2 underline-offset-4" data-design-text-token="label-md">View Timeline</span>
+              <span class="inline-flex items-center justify-center w-11 h-11 rounded-icon bg-brown text-on-brown group-hover:rotate-45 transition-transform duration-icon-rotate ease-icon-rotate" aria-hidden="true">
+                <span class="material-symbols-outlined text-title-sm">arrow_outward</span>
+              </span>
+            </div>
+          </a>
+
+          <a href="../education-certifications/EducationCertifications.html" class="drift-tile group bg-taupe text-on-taupe rounded-tile p-tile-pad flex flex-col justify-between gap-gutter-lg hover:bg-taupe-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-clay transition-colors duration-hover-shift ease-hover-shift">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="font-numeral text-numeral-lg-mobile md:text-numeral-lg text-brown tabular-nums" data-design-text-token="numeral-lg">03</span>
+              <h3 class="font-headline text-headline-md-mobile md:text-headline-md text-deep-brown uppercase" data-design-text-token="headline-md">Education &amp; Certifications</h3>
+              <p class="font-body text-body-md text-on-taupe max-w-prose" data-design-text-token="body-md">
+                B.S. in Computer Science at University of Agriculture, Faisalabad, ICS at PGC, and 6 verified credentials from DeepLearning.AI, Hugging Face, and Google Cloud.
+              </p>
+            </div>
+            <div class="flex items-end justify-between gap-gutter-md">
+              <span class="font-label text-label-md text-deep-brown underline decoration-clay decoration-2 underline-offset-4" data-design-text-token="label-md">View Credentials</span>
+              <span class="inline-flex items-center justify-center w-11 h-11 rounded-icon bg-brown text-on-brown group-hover:rotate-45 transition-transform duration-icon-rotate ease-icon-rotate" aria-hidden="true">
+                <span class="material-symbols-outlined text-title-sm">arrow_outward</span>
+              </span>
+            </div>
+          </a>
+
+          <a href="../contact-hire-me/ContactHireMe.html" class="drift-tile group bg-taupe text-on-taupe rounded-tile p-tile-pad flex flex-col justify-between gap-gutter-lg hover:bg-taupe-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-clay transition-colors duration-hover-shift ease-hover-shift">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="font-numeral text-numeral-lg-mobile md:text-numeral-lg text-brown tabular-nums" data-design-text-token="numeral-lg">04</span>
+              <h3 class="font-headline text-headline-md-mobile md:text-headline-md text-deep-brown uppercase" data-design-text-token="headline-md">Contact &amp; Hire Me</h3>
+              <p class="font-body text-body-md text-on-taupe max-w-prose" data-design-text-token="body-md">
+                Direct email, phone, GitHub, LinkedIn, and a structured Hire Me inquiry form for internships or AI/full-stack roles.
+              </p>
+            </div>
+            <div class="flex items-end justify-between gap-gutter-md">
+              <span class="font-label text-label-md text-deep-brown underline decoration-clay decoration-2 underline-offset-4" data-design-text-token="label-md">Get in Touch</span>
+              <span class="inline-flex items-center justify-center w-11 h-11 rounded-icon bg-brown text-on-brown group-hover:rotate-45 transition-transform duration-icon-rotate ease-icon-rotate" aria-hidden="true">
+                <span class="material-symbols-outlined text-title-sm">arrow_outward</span>
+              </span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Interactive Resume / CV Modal -->
+  <div id="resume-modal" role="dialog" aria-modal="true" aria-labelledby="resume-modal-title" class="hidden fixed inset-0 z-50 bg-deep-brown/65 p-gutter-md md:p-gutter-xl flex items-start justify-center overflow-y-auto">
+    <div class="w-full max-w-3xl bg-near-white border border-taupe rounded-tile p-tile-pad flex flex-col gap-gutter-lg my-gutter-lg">
+      <div class="flex items-start justify-between gap-gutter-md pb-gutter-md border-b border-taupe">
+        <div class="flex flex-col gap-gutter-xs">
+          <h2 id="resume-modal-title" class="font-headline text-headline-lg-mobile md:text-headline-lg text-deep-brown uppercase" data-design-text-token="headline-lg">Huzaifa Safdar</h2>
+          <p class="font-title text-title-sm text-brown" data-design-text-token="title-sm">AI/ML Engineer | Full-Stack Developer</p>
+          <p class="font-label text-label-sm text-brown" data-design-text-token="label-sm">Faisalabad, Pakistan · +92 333 2536123 · huzaifasafdar310@gmail.com</p>
+          <div class="flex flex-wrap items-center gap-x-gutter-md gap-y-gutter-xs">
+            <a href="https://linkedin.com/in/huzaifaali-" target="_blank" rel="noopener noreferrer" class="font-label text-label-sm text-deep-brown underline decoration-clay decoration-2 underline-offset-4 hover:text-clay transition-colors duration-hover-shift" data-design-text-token="label-sm">linkedin.com/in/huzaifaali-</a>
+            <a href="https://github.com/HuzaifaSafdar311" target="_blank" rel="noopener noreferrer" class="font-label text-label-sm text-deep-brown underline decoration-clay decoration-2 underline-offset-4 hover:text-clay transition-colors duration-hover-shift" data-design-text-token="label-sm">github.com/HuzaifaSafdar311</a>
+            <a href="https://huzaifasafdar310-portfolio.vercel.app" target="_blank" rel="noopener noreferrer" class="font-label text-label-sm text-deep-brown underline decoration-clay decoration-2 underline-offset-4 hover:text-clay transition-colors duration-hover-shift" data-design-text-token="label-sm">huzaifasafdar310-portfolio.vercel.app</a>
+          </div>
+        </div>
+        <button id="close-resume-modal" type="button" aria-label="Close resume" class="inline-flex items-center justify-center w-11 h-11 rounded-icon bg-taupe text-on-taupe hover:bg-taupe-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-clay transition-colors duration-hover-shift shrink-0">
+          <span class="material-symbols-outlined text-title-sm" aria-hidden="true">close</span>
+        </button>
+      </div>
+
+      <div class="flex flex-col gap-gutter-lg">
+        <!-- Summary -->
+        <section class="flex flex-col gap-gutter-xs">
+          <h3 class="font-title text-title-sm text-deep-brown uppercase tracking-wide pb-gutter-xs border-b border-taupe/60" data-design-text-token="title-sm">Summary</h3>
+          <p class="font-body text-body-md text-brown" data-design-text-token="body-md">
+            AI/ML engineer who ships LLM-powered systems: RAG, agentic backends, async data pipelines and computer vision. Strong in Python, FastAPI and React, with measurable results and accuracy-tested releases. Seeking a Software Engineering internship at Google.
+          </p>
+        </section>
+
+        <!-- Education -->
+        <section class="flex flex-col gap-gutter-xs">
+          <h3 class="font-title text-title-sm text-deep-brown uppercase tracking-wide pb-gutter-xs border-b border-taupe/60" data-design-text-token="title-sm">Education</h3>
+          <div class="flex flex-wrap items-baseline justify-between gap-gutter-xs">
+            <p class="font-body text-body-md text-deep-brown font-bold" data-design-text-token="body-md">University of Agriculture, Faisalabad</p>
+            <span class="font-label text-label-sm text-brown" data-design-text-token="label-sm">Sep 2026 – Mar 2030</span>
+          </div>
+          <div class="flex flex-wrap items-baseline justify-between gap-gutter-xs">
+            <p class="font-body text-body-md text-brown" data-design-text-token="body-md">B.S. in Computer Science</p>
+            <span class="font-label text-label-sm text-brown" data-design-text-token="label-sm">Faisalabad, Pakistan</span>
+          </div>
+        </section>
+
+        <!-- Technical Skills -->
+        <section class="flex flex-col gap-gutter-xs">
+          <h3 class="font-title text-title-sm text-deep-brown uppercase tracking-wide pb-gutter-xs border-b border-taupe/60" data-design-text-token="title-sm">Technical Skills</h3>
+          <ul class="flex flex-col gap-gutter-xs">
+            <li class="font-body text-body-md text-brown" data-design-text-token="body-md"><strong class="text-deep-brown">Languages:</strong> Python, TypeScript, JavaScript, SQL, C++</li>
+            <li class="font-body text-body-md text-brown" data-design-text-token="body-md"><strong class="text-deep-brown">AI/ML:</strong> LLM applications, RAG, hybrid retrieval (dense + BM25/FTS5), agentic AI (ReAct, smolagents), RLHF/reward modeling, PyTorch, HuggingFace Transformers, sentence-transformers, YOLOv8, OpenCV</li>
+            <li class="font-body text-body-md text-brown" data-design-text-token="body-md"><strong class="text-deep-brown">LLM APIs:</strong> Groq (Llama), Claude, Gemini</li>
+            <li class="font-body text-body-md text-brown" data-design-text-token="body-md"><strong class="text-deep-brown">Backend:</strong> FastAPI, NestJS, Flask, Node.js, Celery, Redis, httpx, asyncio, REST APIs, Prisma, SQLite</li>
+            <li class="font-body text-body-md text-brown" data-design-text-token="body-md"><strong class="text-deep-brown">Frontend:</strong> React, Next.js, Tailwind CSS, Chrome Extensions</li>
+            <li class="font-body text-body-md text-brown" data-design-text-token="body-md"><strong class="text-deep-brown">Tools:</strong> Git/GitHub, Docker, Supabase, Cloudflare R2, FFmpeg, Semgrep, Bandit, Vercel</li>
+          </ul>
+        </section>
+
+        <!-- Experience -->
+        <section class="flex flex-col gap-gutter-md">
+          <h3 class="font-title text-title-sm text-deep-brown uppercase tracking-wide pb-gutter-xs border-b border-taupe/60" data-design-text-token="title-sm">Experience</h3>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex flex-wrap items-baseline justify-between gap-gutter-xs">
+              <p class="font-body text-body-md text-deep-brown font-bold" data-design-text-token="body-md">Tech Soul — AI Full Stack Intern</p>
+              <span class="font-label text-label-sm text-brown" data-design-text-token="label-sm">6 months · Pakistan</span>
+            </div>
+            <ul class="list-disc pl-5 flex flex-col gap-gutter-xs">
+              <li class="font-body text-body-md text-brown" data-design-text-token="body-md">Shipped AI-powered features end to end, connecting FastAPI backends to React/Next.js frontends.</li>
+              <li class="font-body text-body-md text-brown" data-design-text-token="body-md">Integrated LLM APIs into product workflows, including prompt design, response handling and fallback logic.</li>
+              <li class="font-body text-body-md text-brown" data-design-text-token="body-md">Designed REST APIs and database schemas; worked in Git-based workflows with code review and iterative delivery.</li>
+            </ul>
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex flex-wrap items-baseline justify-between gap-gutter-xs">
+              <p class="font-body text-body-md text-deep-brown font-bold" data-design-text-token="body-md">DecodeLabs — AI/ML Intern</p>
+              <span class="font-label text-label-sm text-brown" data-design-text-token="label-sm">Mar 2024 – Jun 2024 · Remote</span>
+            </div>
+            <ul class="list-disc pl-5 flex flex-col gap-gutter-xs">
+              <li class="font-body text-body-md text-brown" data-design-text-token="body-md">Built a cosine-similarity recommendation engine end to end, shipping the scoring backend as a production React feature.</li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- Projects -->
+        <section class="flex flex-col gap-gutter-md">
+          <h3 class="font-title text-title-sm text-deep-brown uppercase tracking-wide pb-gutter-xs border-b border-taupe/60" data-design-text-token="title-sm">Projects</h3>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex flex-wrap items-baseline justify-between gap-gutter-xs">
+              <p class="font-body text-body-md text-deep-brown font-bold" data-design-text-token="body-md">Qanoon Saathi – AI Legal Assistant for Pakistan</p>
+              <span class="font-label text-label-sm text-brown" data-design-text-token="label-sm">Sep 2026</span>
+            </div>
+            <p class="font-label text-label-sm text-clay" data-design-text-token="label-sm">Python, FastAPI, SQLite FTS5, sentence-transformers, Groq</p>
+            <ul class="list-disc pl-5 flex flex-col gap-gutter-xs">
+              <li class="font-body text-body-md text-brown" data-design-text-token="body-md">Scraped and indexed 3,800+ statutes from 12 government legal portals; built hybrid retrieval (384-dim dense embeddings + SQLite FTS5) over 118,000+ semantic chunks.</li>
+              <li class="font-body text-body-md text-brown" data-design-text-token="body-md">Designed a multi-stage LLM pipeline (query expansion, hybrid retrieval, grounded synthesis with statutory citations) with English/Urdu support and RTL layout.</li>
+              <li class="font-body text-body-md text-brown" data-design-text-token="body-md">Ran an accuracy audit across criminal, family, inheritance and tenancy law, fixing citation mismatches and hallucinations; system declines out-of-corpus queries instead of guessing.</li>
+            </ul>
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex flex-wrap items-baseline justify-between gap-gutter-xs">
+              <p class="font-body text-body-md text-deep-brown font-bold" data-design-text-token="body-md">PrefLearn – Self-Improving Chatbot via RLHF-lite</p>
+              <span class="font-label text-label-sm text-brown" data-design-text-token="label-sm">Feb 2026 – Apr 2026</span>
+            </div>
+            <p class="font-label text-label-sm text-clay" data-design-text-token="label-sm">PyTorch, HuggingFace Transformers, FastAPI, React, SQLite</p>
+            <ul class="list-disc pl-5 flex flex-col gap-gutter-xs">
+              <li class="font-body text-body-md text-brown" data-design-text-token="body-md">Trained a DistilBERT reward model (Bradley-Terry ranking loss) on human A/B votes to pick the best of N Llama 3.3 70B candidates.</li>
+            </ul>
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex flex-wrap items-baseline justify-between gap-gutter-xs">
+              <p class="font-body text-body-md text-deep-brown font-bold" data-design-text-token="body-md">NexERP – Multi-Tenant SaaS ERP</p>
+              <span class="font-label text-label-sm text-brown" data-design-text-token="label-sm">2026</span>
+            </div>
+            <p class="font-label text-label-sm text-clay" data-design-text-token="label-sm">NestJS, Next.js 15, Prisma, Turborepo</p>
+            <ul class="list-disc pl-5 flex flex-col gap-gutter-xs">
+              <li class="font-body text-body-md text-brown" data-design-text-token="body-md">Built a textile-to-retail ERP with a 46-model Prisma schema; hardened security, fixed idempotency, expanded tests.</li>
+            </ul>
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex flex-wrap items-baseline justify-between gap-gutter-xs">
+              <p class="font-body text-body-md text-deep-brown font-bold" data-design-text-token="body-md">ClipForge – AI Video Clipping Pipeline</p>
+              <span class="font-label text-label-sm text-brown" data-design-text-token="label-sm">Jun 2026 – Aug 2026</span>
+            </div>
+            <p class="font-label text-label-sm text-clay" data-design-text-token="label-sm">Flask, Groq, faster-whisper, FFmpeg</p>
+            <ul class="list-disc pl-5 flex flex-col gap-gutter-xs">
+              <li class="font-body text-body-md text-brown" data-design-text-token="body-md">Detects highlights in long videos, generates captioned vertical clips, auto-uploads to YouTube Shorts.</li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- Certifications -->
+        <section class="flex flex-col gap-gutter-xs">
+          <h3 class="font-title text-title-sm text-deep-brown uppercase tracking-wide pb-gutter-xs border-b border-taupe/60" data-design-text-token="title-sm">Certifications</h3>
+          <p class="font-body text-body-md text-brown" data-design-text-token="body-md">
+            Supervised Machine Learning: Regression and Classification (DeepLearning.AI) · Tata GenAI-Powered Data Analytics Job Simulation · AI Agents Course (Hugging Face) · Develop Generative AI Applications: Get Started · What Is Generative AI? · Describe Cloud Computing
+          </p>
+        </section>
+      </div>
+
+      <div class="flex flex-wrap items-center justify-between gap-gutter-md pt-gutter-md border-t border-taupe">
+        <div class="flex flex-wrap items-center gap-gutter-sm">
+          <a href="https://linkedin.com/in/huzaifaali-" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs px-gutter-lg py-gutter-md rounded-full bg-brown text-on-brown font-label text-label-md hover:bg-deep-brown focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-clay transition-colors duration-hover-shift">
+            <span data-design-text-token="label-md">Open LinkedIn</span>
+            <span class="material-symbols-outlined text-body-lg" aria-hidden="true">arrow_outward</span>
+          </a>
+          <a href="https://github.com/HuzaifaSafdar311" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs px-gutter-lg py-gutter-md rounded-full bg-taupe text-on-taupe font-label text-label-md hover:bg-taupe-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-clay transition-colors duration-hover-shift">
+            <span data-design-text-token="label-md">GitHub</span>
+            <span class="material-symbols-outlined text-body-lg" aria-hidden="true">arrow_outward</span>
+          </a>
+        </div>
+        <button type="button" id="close-resume-modal-btn" class="px-gutter-lg py-gutter-md rounded-full bg-taupe text-on-taupe font-label text-label-md hover:bg-taupe-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-clay transition-colors duration-hover-shift">
+          <span data-design-text-token="label-md">Close</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <footer id="site-footer" class="w-full bg-warm-sand border-t border-taupe/50 overflow-hidden">
+    <div class="footer-stream w-full bg-near-white border-b border-taupe/40 py-gutter-sm" aria-hidden="true">
+      <div class="footer-stream-track items-center gap-gutter-lg">
+        <div class="flex items-center gap-gutter-lg px-gutter-md">
+          <span class="font-label text-label-sm text-brown whitespace-nowrap">Huzaifa Safdar</span>
+          <span class="w-1.5 h-1.5 rounded-full bg-clay shrink-0"></span>
+          <span class="font-label text-label-sm text-brown whitespace-nowrap">Faisalabad, Pakistan</span>
+          <span class="w-1.5 h-1.5 rounded-full bg-clay shrink-0"></span>
+          <span class="font-label text-label-sm text-brown whitespace-nowrap">AI/ML Engineer &amp; Full-Stack Developer</span>
+          <span class="w-1.5 h-1.5 rounded-full bg-clay shrink-0"></span>
+          <span class="font-label text-label-sm text-brown whitespace-nowrap">Seeking SWE Internship at Google</span>
+          <span class="w-1.5 h-1.5 rounded-full bg-clay shrink-0"></span>
+        </div>
+        <div class="footer-stream-dup flex items-center gap-gutter-lg px-gutter-md">
+          <span class="font-label text-label-sm text-brown whitespace-nowrap">Huzaifa Safdar</span>
+          <span class="w-1.5 h-1.5 rounded-full bg-clay shrink-0"></span>
+          <span class="font-label text-label-sm text-brown whitespace-nowrap">Faisalabad, Pakistan</span>
+          <span class="w-1.5 h-1.5 rounded-full bg-clay shrink-0"></span>
+          <span class="font-label text-label-sm text-brown whitespace-nowrap">AI/ML Engineer &amp; Full-Stack Developer</span>
+          <span class="w-1.5 h-1.5 rounded-full bg-clay shrink-0"></span>
+          <span class="font-label text-label-sm text-brown whitespace-nowrap">Seeking SWE Internship at Google</span>
+          <span class="w-1.5 h-1.5 rounded-full bg-clay shrink-0"></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="max-w-6xl mx-auto px-page-x py-gutter-lg flex flex-wrap items-center justify-between gap-gutter-md">
+      <p class="font-body text-label-md text-brown" data-design-text-token="label-md">Huzaifa Safdar · Faisalabad, Pakistan</p>
+      <a href="#hero" class="magnetic-btn group inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-taupe text-on-taupe font-label text-label-sm hover:bg-taupe-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-clay transition-colors duration-hover-shift">
+        <span data-design-text-token="label-sm">Back to top</span>
+        <span class="material-symbols-outlined text-body-md group-hover:-translate-y-0.5 transition-transform duration-hover-shift" aria-hidden="true">arrow_upward</span>
+      </a>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var prefersReducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var isCoarsePointer = window.matchMedia && window.matchMedia('(pointer: coarse)').matches;
+
+      // 1. Custom desktop cursor ring
+      var cursorRing = document.getElementById('cursor-ring');
+      if (cursorRing && !prefersReducedMotion && !isCoarsePointer) {
+        var cx = -100, cy = -100;
+        var tx = -100, ty = -100;
+        var ringVisible = false;
+
+        document.addEventListener('mousemove', function (e) {
+          tx = e.clientX;
+          ty = e.clientY;
+          if (!ringVisible) {
+            cx = tx;
+            cy = ty;
+            ringVisible = true;
+            cursorRing.style.opacity = '1';
+          }
+          var target = e.target;
+          var isInteractive = target && target.closest && target.closest('a, button, article');
+          cursorRing.classList.toggle('is-active', Boolean(isInteractive));
+        }, { passive: true });
+
+        document.addEventListener('mouseleave', function () {
+          ringVisible = false;
+          cursorRing.style.opacity = '0';
+        });
+
+        function tickCursor() {
+          if (ringVisible) {
+            cx += (tx - cx) * 0.22;
+            cy += (ty - cy) * 0.22;
+            cursorRing.style.transform = 'translate3d(' + cx + 'px, ' + cy + 'px, 0) translate(-50%, -50%)';
+          }
+          requestAnimationFrame(tickCursor);
+        }
+        requestAnimationFrame(tickCursor);
+      }
+
+      // 2. Magnetic buttons
+      if (!prefersReducedMotion && !isCoarsePointer) {
+        document.querySelectorAll('.magnetic-btn').forEach(function (btn) {
+          btn.addEventListener('mousemove', function (e) {
+            var rect = btn.getBoundingClientRect();
+            var dx = (e.clientX - (rect.left + rect.width / 2)) * 0.22;
+            var dy = (e.clientY - (rect.top + rect.height / 2)) * 0.22;
+            btn.style.transform = 'translate3d(' + dx.toFixed(1) + 'px, ' + dy.toFixed(1) + 'px, 0)';
+          });
+          btn.addEventListener('mouseleave', function () {
+            btn.style.transform = 'translate3d(0, 0, 0)';
+          });
+        });
+      }
+
+      // 3. Service tiles subtle pointer drift
+      if (!prefersReducedMotion && !isCoarsePointer) {
+        document.querySelectorAll('.drift-tile').forEach(function (tile) {
+          tile.addEventListener('mousemove', function (e) {
+            var rect = tile.getBoundingClientRect();
+            var nx = (e.clientX - rect.left) / rect.width - 0.5;
+            var ny = (e.clientY - rect.top) / rect.height - 0.5;
+            tile.style.transform = 'translate3d(' + (nx * 8).toFixed(1) + 'px, ' + (ny * 8).toFixed(1) + 'px, 0)';
+          });
+          tile.addEventListener('mouseleave', function () {
+            tile.style.transform = 'translate3d(0, 0, 0)';
+          });
+        });
+      }
+
+      // 4. Motion header: scroll progress bar & hide-on-scroll-down / reveal-on-scroll-up
+      var headerEl = document.getElementById('site-header');
+      var progressEl = document.getElementById('scroll-progress');
+      var lastScrollY = window.scrollY || 0;
+
+      function updateHeaderScroll() {
+        var currentY = window.scrollY || 0;
+        var maxScroll = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+        var ratio = Math.min(1, Math.max(0, currentY / maxScroll));
+        if (progressEl) {
+          progressEl.style.transform = 'scaleX(' + ratio.toFixed(4) + ')';
+        }
+        if (headerEl && !prefersReducedMotion) {
+          if (currentY > 120 && currentY > lastScrollY + 6) {
+            headerEl.classList.add('is-hidden');
+          } else if (currentY < lastScrollY - 4 || currentY <= 120) {
+            headerEl.classList.remove('is-hidden');
+          }
+        }
+        lastScrollY = currentY;
+      }
+
+      window.addEventListener('scroll', updateHeaderScroll, { passive: true });
+      updateHeaderScroll();
+
+      // 5. Resume / CV Modal
+      var resumeModal = document.getElementById('resume-modal');
+      function openResumeModal() {
+        if (!resumeModal) return;
+        resumeModal.classList.remove('hidden');
+        document.body.style.overflow = 'hidden';
+      }
+      function closeResumeModal() {
+        if (!resumeModal) return;
+        resumeModal.classList.add('hidden');
+        document.body.style.overflow = '';
+      }
+      document.querySelectorAll('[data-open-resume]').forEach(function (btn) {
+        btn.addEventListener('click', openResumeModal);
+      });
+      var closeRes1 = document.getElementById('close-resume-modal');
+      var closeRes2 = document.getElementById('close-resume-modal-btn');
+      if (closeRes1) closeRes1.addEventListener('click', closeResumeModal);
+      if (closeRes2) closeRes2.addEventListener('click', closeResumeModal);
+      if (resumeModal) {
+        resumeModal.addEventListener('click', function (e) {
+          if (e.target === resumeModal) closeResumeModal();
+        });
+      }
+
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') {
+          closeResumeModal();
+        }
+      });
+    })();
+  </script>
+
+
+</body></html>

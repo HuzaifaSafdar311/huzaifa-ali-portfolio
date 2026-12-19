@@ -1,0 +1,663 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Huzaifa Safdar — Projects</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="e3242427478e331f===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-sand': '#faefe6',
+        'near-white': '#fffdfb',
+        'taupe': '#d6c5b4',
+        'taupe-hover': '#cdb9a6',
+        'on-taupe': '#4a382b',
+        'pale-taupe': '#d3c2b2',
+        'brown': '#6b5443',
+        'on-brown': '#fffdfb',
+        'deep-brown': '#4a382b',
+        'clay': '#a8663a',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'icon': '10px',
+        'md': '14px',
+        'tile': '22px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'tile-pad': '32px',
+        'section-y': '96px',
+        'page-x': '24px',
+      },
+      fontFamily: {
+        'display': ['"Anton"', 'sans-serif'],
+        'headline': ['"Anton"', 'sans-serif'],
+        'numeral': ['"Montserrat"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-hero': ['144px', { lineHeight: '144px', letterSpacing: '2px', fontWeight: '400' }],
+        'display-hero-mobile': ['32px', { lineHeight: '36px', letterSpacing: '1px', fontWeight: '400' }],
+        'display-section': ['128px', { lineHeight: '128px', letterSpacing: '2px', fontWeight: '400' }],
+        'display-section-mobile': ['32px', { lineHeight: '36px', letterSpacing: '1px', fontWeight: '400' }],
+        'headline-lg': ['56px', { lineHeight: '62px', letterSpacing: '1px', fontWeight: '400' }],
+        'headline-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '0.5px', fontWeight: '400' }],
+        'headline-md': ['36px', { lineHeight: '40px', letterSpacing: '0.5px', fontWeight: '400' }],
+        'headline-md-mobile': ['28px', { lineHeight: '32px', letterSpacing: '0.5px', fontWeight: '400' }],
+        'numeral-lg': ['64px', { lineHeight: '64px', letterSpacing: '-3px', fontWeight: '800' }],
+        'numeral-lg-mobile': ['32px', { lineHeight: '34px', letterSpacing: '-1.5px', fontWeight: '800' }],
+        'title-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['18px', { lineHeight: '29px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'hover-shift': '200ms',
+        'icon-rotate': '250ms',
+        'magnetic-pull': '180ms',
+      },
+      transitionDelay: {
+        'hover-shift': '0ms',
+        'icon-rotate': '0ms',
+        'magnetic-pull': '0ms',
+      },
+      transitionTimingFunction: {
+        'hover-shift': 'cubic-bezier(0.2, 0, 0, 1)',
+        'icon-rotate': 'cubic-bezier(0.2, 0, 0, 1)',
+        'magnetic-pull': 'ease-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Lato:wght@400;700&amp;family=Montserrat:wght@800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+
+    .giant-title {
+      font-size: clamp(2.5rem, 11vw, 9rem);
+      line-height: 0.92;
+      letter-spacing: 0.02em;
+    }
+
+    .nav-link {
+      position: relative;
+      display: inline-block;
+    }
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: -4px;
+      width: 100%;
+      height: 2px;
+      background-color: #a8663a;
+      transform: scaleX(0);
+      transform-origin: left center;
+      transition: transform 220ms cubic-bezier(0.2, 0, 0, 1);
+    }
+    .nav-link:hover::after,
+    .nav-link:focus-visible::after,
+    .nav-link.is-active::after {
+      transform: scaleX(1);
+    }
+    #site-header {
+      transition: transform 240ms cubic-bezier(0.2, 0, 0, 1), background-color 200ms ease-out;
+    }
+    #site-header.is-hidden {
+      transform: translateY(-100%);
+    }
+
+    @keyframes footer-stream {
+      0% { transform: translate3d(0, 0, 0); }
+      100% { transform: translate3d(-50%, 0, 0); }
+    }
+    .footer-stream-track {
+      display: flex;
+      width: max-content;
+      animation: footer-stream 36s linear infinite;
+      will-change: transform;
+    }
+    .footer-stream:hover .footer-stream-track {
+      animation-play-state: paused;
+    }
+
+    #cursor-ring {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 28px;
+      height: 28px;
+      border: 1.5px solid #6b5443;
+      border-radius: 9999px;
+      pointer-events: none;
+      z-index: 60;
+      opacity: 0;
+      transform: translate3d(-50%, -50%, 0);
+      transition: width 160ms ease-out, height 160ms ease-out, border-color 160ms ease-out, opacity 160ms ease-out;
+    }
+    #cursor-ring.is-active {
+      width: 44px;
+      height: 44px;
+      border-color: #a8663a;
+    }
+    @media (pointer: coarse), (prefers-reduced-motion: reduce) {
+      #cursor-ring {
+        display: none !important;
+      }
+    }
+
+    .tilt-card, .magnetic-btn {
+      will-change: transform;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .tilt-card, .magnetic-btn, #site-header {
+        transform: none !important;
+        transition: none !important;
+      }
+      .footer-stream-track {
+        animation: none !important;
+        flex-wrap: wrap;
+        width: 100%;
+        justify-content: center;
+      }
+      .footer-stream-dup {
+        display: none !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-warm-sand text-deep-brown font-body antialiased selection:bg-clay selection:text-near-white">
+
+  <div id="cursor-ring" aria-hidden="true"></div>
+
+  <!-- Motion Header -->
+  <header id="site-header" class="sticky top-0 z-40 w-full bg-warm-sand/95 border-b border-taupe/40">
+    <nav aria-label="Primary navigation" class="max-w-6xl mx-auto px-page-x py-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+      <a href="../huzaifa-ali-portfolio/HuzaifaAliPortfolio.html" class="magnetic-btn font-display text-headline-md-mobile md:text-headline-md text-deep-brown uppercase tracking-wide focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-clay">
+        <span data-design-text-token="headline-md">HS</span>
+      </a>
+      <ul class="flex items-center flex-wrap gap-gutter-md md:gap-gutter-lg">
+        <li>
+          <a href="../huzaifa-ali-portfolio/HuzaifaAliPortfolio.html" class="nav-link font-label text-label-md text-brown hover:text-deep-brown focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-clay">
+            <span data-design-text-token="label-md">Home</span>
+          </a>
+        </li>
+        <li>
+          <a href="#projects-grid" aria-current="page" class="nav-link is-active font-label text-label-md text-deep-brown focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-clay">
+            <span data-design-text-token="label-md">Projects</span>
+          </a>
+        </li>
+        <li>
+          <a href="../work-experience-timeline/WorkExperienceTimeline.html" class="nav-link font-label text-label-md text-brown hover:text-deep-brown focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-clay">
+            <span data-design-text-token="label-md">Experience</span>
+          </a>
+        </li>
+        <li>
+          <a href="../education-certifications/EducationCertifications.html" class="nav-link font-label text-label-md text-brown hover:text-deep-brown focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-clay">
+            <span data-design-text-token="label-md">Education</span>
+          </a>
+        </li>
+        <li>
+          <a href="../contact-hire-me/ContactHireMe.html" class="nav-link font-label text-label-md text-brown hover:text-deep-brown focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-clay">
+            <span data-design-text-token="label-md">Contact</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+    <div class="w-full h-0.5 bg-taupe/40 overflow-hidden" aria-hidden="true">
+      <div id="scroll-progress" class="h-full w-full bg-clay origin-left" style="transform: scaleX(0);"></div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. PROJECTS HEADER (Warm Sand) -->
+    <section id="projects-hero" class="relative w-full bg-warm-sand py-section-y overflow-hidden">
+      <div class="max-w-6xl mx-auto px-page-x">
+        <div class="select-none pointer-events-none" aria-hidden="true">
+          <span class="giant-title font-display text-pale-taupe uppercase">PROJECTS</span>
+        </div>
+        <div class="flex flex-wrap items-end justify-between gap-gutter-lg -mt-4 md:-mt-8 relative z-10">
+          <div class="flex flex-col gap-gutter-sm max-w-2xl">
+            <h1 class="font-headline text-headline-lg-mobile md:text-headline-lg text-deep-brown uppercase">
+              <span data-design-text-token="headline-lg">Selected Work</span>
+            </h1>
+            <p class="font-body text-body-lg text-brown max-w-prose" data-design-text-token="body-lg">
+              Production RAG engines, RLHF pipelines, multi-tenant SaaS backends, and async automation tools.
+            </p>
+          </div>
+          <div class="flex flex-wrap items-center gap-gutter-xs" role="group" aria-label="Filter projects by category">
+            <button type="button" data-filter="all" aria-pressed="true" class="project-filter-btn px-gutter-md py-gutter-xs rounded-full bg-brown text-on-brown font-label text-label-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-clay transition-colors duration-hover-shift" data-design-text-token="label-sm">All</button>
+            <button type="button" data-filter="ai-ml" aria-pressed="false" class="project-filter-btn px-gutter-md py-gutter-xs rounded-full bg-taupe text-on-taupe hover:bg-taupe-hover font-label text-label-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-clay transition-colors duration-hover-shift" data-design-text-token="label-sm">AI / ML</button>
+            <button type="button" data-filter="full-stack" aria-pressed="false" class="project-filter-btn px-gutter-md py-gutter-xs rounded-full bg-taupe text-on-taupe hover:bg-taupe-hover font-label text-label-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-clay transition-colors duration-hover-shift" data-design-text-token="label-sm">Full-Stack</button>
+            <button type="button" data-filter="pipelines" aria-pressed="false" class="project-filter-btn px-gutter-md py-gutter-xs rounded-full bg-taupe text-on-taupe hover:bg-taupe-hover font-label text-label-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-clay transition-colors duration-hover-shift" data-design-text-token="label-sm">Pipelines &amp; Tools</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. PROJECTS GRID (Near White) -->
+    <section id="projects-grid" aria-label="Projects list" class="w-full bg-near-white py-section-y">
+      <div class="max-w-6xl mx-auto px-page-x grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg">
+
+        <!-- 1. Qanoon Saathi -->
+        <article data-category="ai-ml" class="tilt-card bg-taupe text-on-taupe rounded-tile p-tile-pad flex flex-col justify-between gap-gutter-lg hover:bg-taupe-hover transition-colors duration-hover-shift ease-hover-shift">
+          <div class="flex flex-col gap-gutter-md">
+            <header class="flex flex-col gap-gutter-xs">
+              <h2 class="font-headline text-headline-md-mobile md:text-headline-md text-deep-brown uppercase" data-design-text-token="headline-md">Qanoon Saathi</h2>
+              <p class="font-label text-label-sm text-on-taupe" data-design-text-token="label-sm">AI Legal Assistant for Pakistan · Sep 2026</p>
+            </header>
+            <p class="font-body text-body-md text-on-taupe" data-design-text-token="body-md">
+              Scraped and indexed 3,800+ statutes across 12 government portals into 118,000+ semantic chunks using 384-dim dense embeddings and SQLite FTS5. A multi-stage Groq pipeline delivers grounded English/Urdu RTL citations and refuses out-of-corpus queries.
+            </p>
+          </div>
+          <footer class="flex items-center justify-between gap-gutter-sm flex-wrap">
+            <div class="flex flex-wrap gap-gutter-xs">
+              <span class="px-gutter-md py-gutter-xs rounded-full bg-near-white text-deep-brown font-label text-label-sm" data-design-text-token="label-sm">Python</span>
+              <span class="px-gutter-md py-gutter-xs rounded-full bg-near-white text-deep-brown font-label text-label-sm" data-design-text-token="label-sm">SQLite FTS5</span>
+              <span class="px-gutter-md py-gutter-xs rounded-full bg-near-white text-deep-brown font-label text-label-sm" data-design-text-token="label-sm">Groq</span>
+            </div>
+            <div class="flex items-center gap-gutter-sm">
+              <button type="button" data-project-detail="qanoon-saathi" class="font-label text-label-sm text-deep-brown underline decoration-clay decoration-2 underline-offset-4 hover:text-brown focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-clay transition-colors duration-hover-shift">
+                <span data-design-text-token="label-sm">Details</span>
+              </button>
+              <a href="https://github.com/HuzaifaSafdar311?tab=repositories" target="_blank" rel="noopener noreferrer" aria-label="Qanoon Saathi on GitHub" class="inline-flex items-center gap-1 font-label text-label-sm text-deep-brown underline decoration-clay decoration-2 underline-offset-4 hover:text-brown transition-colors duration-hover-shift">
+                <span data-design-text-token="label-sm">GitHub</span>
+                <span class="material-symbols-outlined text-label-md" aria-hidden="true">arrow_outward</span>
+              </a>
+            </div>
+          </footer>
+        </article>
+
+        <!-- 2. PrefLearn -->
+        <article data-category="ai-ml" class="tilt-card bg-taupe text-on-taupe rounded-tile p-tile-pad flex flex-col justify-between gap-gutter-lg hover:bg-taupe-hover transition-colors duration-hover-shift ease-hover-shift">
+          <div class="flex flex-col gap-gutter-md">
+            <header class="flex flex-col gap-gutter-xs">
+              <h2 class="font-headline text-headline-md-mobile md:text-headline-md text-deep-brown uppercase" data-design-text-token="headline-md">PrefLearn</h2>
+              <p class="font-label text-label-sm text-on-taupe" data-design-text-token="label-sm">Self-Improving Chatbot · Feb – Apr 2026</p>
+            </header>
+            <p class="font-body text-body-md text-on-taupe" data-design-text-token="body-md">
+              Static chatbots repeat mistakes when they ignore user feedback. PrefLearn trains a DistilBERT reward model with Bradley-Terry ranking loss on human A/B votes to select the best of N Llama 3.3 70B candidates.
+            </p>
+          </div>
+          <footer class="flex items-center justify-between gap-gutter-sm flex-wrap">
+            <div class="flex flex-wrap gap-gutter-xs">
+              <span class="px-gutter-md py-gutter-xs rounded-full bg-near-white text-deep-brown font-label text-label-sm" data-design-text-token="label-sm">PyTorch</span>
+              <span class="px-gutter-md py-gutter-xs rounded-full bg-near-white text-deep-brown font-label text-label-sm" data-design-text-token="label-sm">Transformers</span>
+              <span class="px-gutter-md py-gutter-xs rounded-full bg-near-white text-deep-brown font-label text-label-sm" data-design-text-token="label-sm">FastAPI</span>
+            </div>
+            <div class="flex items-center gap-gutter-sm">
+              <button type="button" data-project-detail="preflearn" class="font-label text-label-sm text-deep-brown underline decoration-clay decoration-2 underline-offset-4 hover:text-brown focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-clay transition-colors duration-hover-shift">
+                <span data-design-text-token="label-sm">Details</span>
+              </button>
+              <a href="https://github.com/HuzaifaSafdar311?tab=repositories" target="_blank" rel="noopener noreferrer" aria-label="PrefLearn on GitHub" class="inline-flex items-center gap-1 font-label text-label-sm text-deep-brown underline decoration-clay decoration-2 underline-offset-4 hover:text-brown transition-colors duration-hover-shift">
+                <span data-design-text-token="label-sm">GitHub</span>
+                <span class="material-symbols-outlined text-label-md" aria-hidden="true">arrow_outward</span>
+              </a>
+            </div>
+          </footer>
+        </article>
+
+        <!-- 3. NexERP -->
+        <article data-category="full-stack" class="tilt-card bg-taupe text-on-taupe rounded-tile p-tile-pad flex flex-col justify-between gap-gutter-lg hover:bg-taupe-hover transition-colors duration-hover-shift ease-hover-shift">
+          <div class="flex flex-col gap-gutter-md">
+            <header class="flex flex-col gap-gutter-xs">
+              <h2 class="font-headline text-headline-md-mobile md:text-headline-md text-deep-brown uppercase" data-design-text-token="headline-md">NexERP</h2>
+              <p class="font-label text-label-sm text-on-taupe" data-design-text-token="label-sm">Multi-Tenant SaaS ERP</p>
+            </header>
+            <p class="font-body text-body-md text-on-taupe" data-design-text-token="body-md">
+              Built a textile-to-retail multi-tenant ERP backed by a 46-model Prisma schema. Hardened tenant security, fixed request idempotency across critical billing paths, and expanded automated test coverage.
+            </p>
+          </div>
+          <footer class="flex items-center justify-between gap-gutter-sm flex-wrap">
+            <div class="flex flex-wrap gap-gutter-xs">
+              <span class="px-gutter-md py-gutter-xs rounded-full bg-near-white text-deep-brown font-label text-label-sm" data-design-text-token="label-sm">NestJS</span>
+              <span class="px-gutter-md py-gutter-xs rounded-full bg-near-white text-deep-brown font-label text-label-sm" data-design-text-token="label-sm">Next.js 15</span>
+              <span class="px-gutter-md py-gutter-xs rounded-full bg-near-white text-deep-brown font-label text-label-sm" data-design-text-token="label-sm">Prisma</span>
+            </div>
+            <div class="flex items-center gap-gutter-sm">
+              <button type="button" data-project-detail="nexerp" class="font-label text-label-sm text-deep-brown underline decoration-clay decoration-2 underline-offset-4 hover:text-brown focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-clay transition-colors duration-hover-shift">
+                <span data-design-text-token="label-sm">Details</span>
+              </button>
+              <a href="https://github.com/HuzaifaSafdar311?tab=repositories" target="_blank" rel="noopener noreferrer" aria-label="NexERP on GitHub" class="inline-flex items-center gap-1 font-label text-label-sm text-deep-brown underline decoration-clay decoration-2 underline-offset-4 hover:text-brown transition-colors duration-hover-shift">
+                <span data-design-text-token="label-sm">GitHub</span>
+                <span class="material-symbols-outlined text-label-md" aria-hidden="true">arrow_outward</span>
+              </a>
+            </div>
+          </footer>
+        </article>
+
+        <!-- 4. ClipForge -->
+        <article data-category="pipelines" class="tilt-card bg-taupe text-on-taupe rounded-tile p-tile-pad flex flex-col justify-between gap-gutter-lg hover:bg-taupe-hover transition-colors duration-hover-shift ease-hover-shift">
+          <div class="flex flex-col gap-gutter-md">
+            <header class="flex flex-col gap-gutter-xs">
+              <h2 class="font-headline text-headline-md-mobile md:text-headline-md text-deep-brown uppercase" data-design-text-token="headline-md">ClipForge</h2>
+              <p class="font-label text-label-sm text-on-taupe" data-design-text-token="label-sm">AI Video Clipping Pipeline · Jun – Aug 2026</p>
+            </header>
+            <p class="font-body text-body-md text-on-taupe" data-design-text-token="body-md">
+              Editing long-form videos into short vertical clips takes hours of manual scrubbing. ClipForge transcribes with faster-whisper, detects highlights via Groq, renders captioned clips in FFmpeg, and auto-uploads to YouTube Shorts.
+            </p>
+          </div>
+          <footer class="flex items-center justify-between gap-gutter-sm flex-wrap">
+            <div class="flex flex-wrap gap-gutter-xs">
+              <span class="px-gutter-md py-gutter-xs rounded-full bg-near-white text-deep-brown font-label text-label-sm" data-design-text-token="label-sm">Flask</span>
+              <span class="px-gutter-md py-gutter-xs rounded-full bg-near-white text-deep-brown font-label text-label-sm" data-design-text-token="label-sm">faster-whisper</span>
+              <span class="px-gutter-md py-gutter-xs rounded-full bg-near-white text-deep-brown font-label text-label-sm" data-design-text-token="label-sm">FFmpeg</span>
+            </div>
+            <div class="flex items-center gap-gutter-sm">
+              <button type="button" data-project-detail="clipforge" class="font-label text-label-sm text-deep-brown underline decoration-clay decoration-2 underline-offset-4 hover:text-brown focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-clay transition-colors duration-hover-shift">
+                <span data-design-text-token="label-sm">Details</span>
+              </button>
+              <a href="https://github.com/HuzaifaSafdar311?tab=repositories" target="_blank" rel="noopener noreferrer" aria-label="ClipForge on GitHub" class="inline-flex items-center gap-1 font-label text-label-sm text-deep-brown underline decoration-clay decoration-2 underline-offset-4 hover:text-brown transition-colors duration-hover-shift">
+                <span data-design-text-token="label-sm">GitHub</span>
+                <span class="material-symbols-outlined text-label-md" aria-hidden="true">arrow_outward</span>
+              </a>
+            </div>
+          </footer>
+        </article>
+
+        <!-- 5. JobFinder v3.0 -->
+        <article data-category="pipelines" class="tilt-card bg-taupe text-on-taupe rounded-tile p-tile-pad flex flex-col justify-between gap-gutter-lg hover:bg-taupe-hover transition-colors duration-hover-shift ease-hover-shift">
+          <div class="flex flex-col gap-gutter-md">
+            <header class="flex flex-col gap-gutter-xs">
+              <h2 class="font-headline text-headline-md-mobile md:text-headline-md text-deep-brown uppercase" data-design-text-token="headline-md">JobFinder v3.0</h2>
+              <p class="font-label text-label-sm text-on-taupe" data-design-text-token="label-sm">Async Job Discovery · Jul – Aug 2026</p>
+            </header>
+            <p class="font-body text-body-md text-on-taupe" data-design-text-token="body-md">
+              Crawls 24 job boards concurrently in under 65 seconds using FastAPI and httpx, strips 66% of duplicate postings via RapidFuzz, and scores role relevance with Groq Llama 3.1.
+            </p>
+          </div>
+          <footer class="flex items-center justify-between gap-gutter-sm flex-wrap">
+            <div class="flex flex-wrap gap-gutter-xs">
+              <span class="px-gutter-md py-gutter-xs rounded-full bg-near-white text-deep-brown font-label text-label-sm" data-design-text-token="label-sm">FastAPI</span>
+              <span class="px-gutter-md py-gutter-xs rounded-full bg-near-white text-deep-brown font-label text-label-sm" data-design-text-token="label-sm">httpx</span>
+              <span class="px-gutter-md py-gutter-xs rounded-full bg-near-white text-deep-brown font-label text-label-sm" data-design-text-token="label-sm">Groq</span>
+            </div>
+            <div class="flex items-center gap-gutter-sm">
+              <button type="button" data-project-detail="jobfinder" class="font-label text-label-sm text-deep-brown underline decoration-clay decoration-2 underline-offset-4 hover:text-brown focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-clay transition-colors duration-hover-shift">
+                <span data-design-text-token="label-sm">Details</span>
+              </button>
+              <a href="https://github.com/HuzaifaSafdar311?tab=repositories" target="_blank" rel="noopener noreferrer" aria-label="JobFinder v3.0 on GitHub" class="inline-flex items-center gap-1 font-label text-label-sm text-deep-brown underline decoration-clay decoration-2 underline-offset-4 hover:text-brown transition-colors duration-hover-shift">
+                <span data-design-text-token="label-sm">GitHub</span>
+                <span class="material-symbols-outlined text-label-md" aria-hidden="true">arrow_outward</span>
+              </a>
+            </div>
+          </footer>
+        </article>
+
+        <!-- 6. Infographic Gen -->
+        <article data-category="ai-ml pipelines" class="tilt-card bg-taupe text-on-taupe rounded-tile p-tile-pad flex flex-col justify-between gap-gutter-lg hover:bg-taupe-hover transition-colors duration-hover-shift ease-hover-shift">
+          <div class="flex flex-col gap-gutter-md">
+            <header class="flex flex-col gap-gutter-xs">
+              <h2 class="font-headline text-headline-md-mobile md:text-headline-md text-deep-brown uppercase" data-design-text-token="headline-md">Infographic Gen</h2>
+              <p class="font-label text-label-sm text-on-taupe" data-design-text-token="label-sm">Chrome Extension · Aug 2026</p>
+            </header>
+            <p class="font-body text-body-md text-on-taupe" data-design-text-token="body-md">
+              Turns LinkedIn posts into clean visual summaries in one click. Extracts key concepts with Gemini, fetches icons concurrently via asyncio.gather, and renders graphics server-side with Pillow.
+            </p>
+          </div>
+          <footer class="flex items-center justify-between gap-gutter-sm flex-wrap">
+            <div class="flex flex-wrap gap-gutter-xs">
+              <span class="px-gutter-md py-gutter-xs rounded-full bg-near-white text-deep-brown font-label text-label-sm" data-design-text-token="label-sm">Chrome Ext</span>
+              <span class="px-gutter-md py-gutter-xs rounded-full bg-near-white text-deep-brown font-label text-label-sm" data-design-text-token="label-sm">Gemini</span>
+              <span class="px-gutter-md py-gutter-xs rounded-full bg-near-white text-deep-brown font-label text-label-sm" data-design-text-token="label-sm">FastAPI</span>
+            </div>
+            <div class="flex items-center gap-gutter-sm">
+              <button type="button" data-project-detail="infographic-gen" class="font-label text-label-sm text-deep-brown underline decoration-clay decoration-2 underline-offset-4 hover:text-brown focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-clay transition-colors duration-hover-shift">
+                <span data-design-text-token="label-sm">Details</span>
+              </button>
+              <a href="https://github.com/HuzaifaSafdar311?tab=repositories" target="_blank" rel="noopener noreferrer" aria-label="Infographic Gen on GitHub" class="inline-flex items-center gap-1 font-label text-label-sm text-deep-brown underline decoration-clay decoration-2 underline-offset-4 hover:text-brown transition-colors duration-hover-shift">
+                <span data-design-text-token="label-sm">GitHub</span>
+                <span class="material-symbols-outlined text-label-md" aria-hidden="true">arrow_outward</span>
+              </a>
+            </div>
+          </footer>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- 3. NEXT STEP CTA (Warm Sand) -->
+    <section aria-labelledby="projects-cta-heading" class="w-full bg-warm-sand py-section-y">
+      <div class="max-w-6xl mx-auto px-page-x flex flex-wrap items-center justify-between gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <h2 id="projects-cta-heading" class="font-headline text-headline-md-mobile md:text-headline-md text-deep-brown uppercase" data-design-text-token="headline-md">Want to see the timeline?</h2>
+          <p class="font-body text-body-md text-brown" data-design-text-token="body-md">Explore internships, milestones, or reach out for an AI/full-stack build.</p>
+        </div>
+        <div class="flex flex-wrap items-center gap-gutter-md">
+          <a href="../work-experience-timeline/WorkExperienceTimeline.html" class="magnetic-btn inline-flex items-center justify-center px-gutter-lg py-gutter-md rounded-full bg-taupe text-on-taupe font-label text-label-md hover:bg-taupe-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-clay transition-colors duration-hover-shift">
+            <span data-design-text-token="label-md">View Experience</span>
+          </a>
+          <a href="../contact-hire-me/ContactHireMe.html" class="magnetic-btn inline-flex items-center justify-center px-gutter-lg py-gutter-md rounded-full bg-brown text-on-brown font-label text-label-md hover:bg-deep-brown focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-clay transition-colors duration-hover-shift">
+            <span data-design-text-token="label-md">Hire Me</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Project Case Study Modal -->
+  <div id="project-modal" role="dialog" aria-modal="true" aria-labelledby="project-modal-title" class="hidden fixed inset-0 z-50 bg-deep-brown/65 p-gutter-md md:p-gutter-xl flex items-center justify-center overflow-y-auto">
+    <div class="w-full max-w-2xl bg-near-white border border-taupe rounded-tile p-tile-pad flex flex-col gap-gutter-lg my-auto">
+      <div class="flex items-start justify-between gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <p id="project-modal-meta" class="font-label text-label-sm text-brown" data-design-text-token="label-sm"></p>
+          <h2 id="project-modal-title" class="font-headline text-headline-lg-mobile md:text-headline-lg text-deep-brown uppercase" data-design-text-token="headline-lg"></h2>
+        </div>
+        <button id="close-project-modal" type="button" aria-label="Close project details" class="inline-flex items-center justify-center w-11 h-11 rounded-icon bg-taupe text-on-taupe hover:bg-taupe-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-clay transition-colors duration-hover-shift shrink-0">
+          <span class="material-symbols-outlined text-title-sm" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <div class="flex flex-col gap-gutter-md">
+        <div>
+          <h3 class="font-title text-title-sm text-deep-brown mb-gutter-xs" data-design-text-token="title-sm">Problem &amp; Architecture</h3>
+          <p id="project-modal-arch" class="font-body text-body-md text-brown" data-design-text-token="body-md"></p>
+        </div>
+        <div>
+          <h3 class="font-title text-title-sm text-deep-brown mb-gutter-xs" data-design-text-token="title-sm">Measurable Outcome</h3>
+          <p id="project-modal-outcome" class="font-body text-body-md text-brown" data-design-text-token="body-md"></p>
+        </div>
+        <div id="project-modal-tags" class="flex flex-wrap gap-gutter-xs"></div>
+      </div>
+      <div class="flex flex-wrap items-center justify-between gap-gutter-md pt-gutter-md border-t border-taupe">
+        <a href="https://github.com/HuzaifaSafdar311?tab=repositories" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs px-gutter-lg py-gutter-md rounded-full bg-brown text-on-brown font-label text-label-md hover:bg-deep-brown focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-clay transition-colors duration-hover-shift">
+          <span data-design-text-token="label-md">View on GitHub</span>
+          <span class="material-symbols-outlined text-body-lg" aria-hidden="true">arrow_outward</span>
+        </a>
+        <button type="button" id="close-project-modal-btn" class="px-gutter-lg py-gutter-md rounded-full bg-taupe text-on-taupe font-label text-label-md hover:bg-taupe-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-clay transition-colors duration-hover-shift">
+          <span data-design-text-token="label-md">Close</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <footer id="site-footer" class="w-full bg-warm-sand border-t border-taupe/50 overflow-hidden">
+    <div class="footer-stream w-full bg-near-white border-b border-taupe/40 py-gutter-sm" aria-hidden="true">
+      <div class="footer-stream-track items-center gap-gutter-lg">
+        <div class="flex items-center gap-gutter-lg px-gutter-md">
+          <span class="font-label text-label-sm text-brown whitespace-nowrap">Huzaifa Safdar</span>
+          <span class="w-1.5 h-1.5 rounded-full bg-clay shrink-0"></span>
+          <span class="font-label text-label-sm text-brown whitespace-nowrap">Faisalabad, Pakistan</span>
+          <span class="w-1.5 h-1.5 rounded-full bg-clay shrink-0"></span>
+          <span class="font-label text-label-sm text-brown whitespace-nowrap">AI/ML Engineer &amp; Full-Stack Developer</span>
+          <span class="w-1.5 h-1.5 rounded-full bg-clay shrink-0"></span>
+          <span class="font-label text-label-sm text-brown whitespace-nowrap">Seeking SWE Internship at Google</span>
+          <span class="w-1.5 h-1.5 rounded-full bg-clay shrink-0"></span>
+        </div>
+        <div class="footer-stream-dup flex items-center gap-gutter-lg px-gutter-md">
+          <span class="font-label text-label-sm text-brown whitespace-nowrap">Huzaifa Safdar</span>
+          <span class="w-1.5 h-1.5 rounded-full bg-clay shrink-0"></span>
+          <span class="font-label text-label-sm text-brown whitespace-nowrap">Faisalabad, Pakistan</span>
+          <span class="w-1.5 h-1.5 rounded-full bg-clay shrink-0"></span>
+          <span class="font-label text-label-sm text-brown whitespace-nowrap">AI/ML Engineer &amp; Full-Stack Developer</span>
+          <span class="w-1.5 h-1.5 rounded-full bg-clay shrink-0"></span>
+          <span class="font-label text-label-sm text-brown whitespace-nowrap">Seeking SWE Internship at Google</span>
+          <span class="w-1.5 h-1.5 rounded-full bg-clay shrink-0"></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="max-w-6xl mx-auto px-page-x py-gutter-lg flex flex-wrap items-center justify-between gap-gutter-md">
+      <p class="font-body text-label-md text-brown" data-design-text-token="label-md">Huzaifa Safdar · Faisalabad, Pakistan</p>
+      <a href="#projects-hero" class="magnetic-btn group inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-taupe text-on-taupe font-label text-label-sm hover:bg-taupe-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-clay transition-colors duration-hover-shift">
+        <span data-design-text-token="label-sm">Back to top</span>
+        <span class="material-symbols-outlined text-body-md group-hover:-translate-y-0.5 transition-transform duration-hover-shift" aria-hidden="true">arrow_upward</span>
+      </a>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var prefersReducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var isCoarsePointer = window.matchMedia && window.matchMedia('(pointer: coarse)').matches;
+
+      var cursorRing = document.getElementById('cursor-ring');
+      if (cursorRing && !prefersReducedMotion && !isCoarsePointer) {
+        var cx = -100, cy = -100, tx = -100, ty = -100, ringVisible = false;
+        document.addEventListener('mousemove', function (e) {
+          tx = e.clientX; ty = e.clientY;
+          if (!ringVisible) { cx = tx; cy = ty; ringVisible = true; cursorRing.style.opacity = '1'; }
+          var target = e.target;
+          cursorRing.classList.toggle('is-active', Boolean(target && target.closest && target.closest('a, button, article')));
+        }, { passive: true });
+        document.addEventListener('mouseleave', function () { ringVisible = false; cursorRing.style.opacity = '0'; });
+        function tickCursor() {
+          cx += (tx - cx) * 0.22; cy += (ty - cy) * 0.22;
+          cursorRing.style.transform = 'translate3d(' + (cx - cursorRing.offsetWidth / 2) + 'px, ' + (cy - cursorRing.offsetHeight / 2) + 'px, 0)';
+          requestAnimationFrame(tickCursor);
+        }
+        requestAnimationFrame(tickCursor);
+      }
+
+      if (!prefersReducedMotion && !isCoarsePointer) {
+        document.querySelectorAll('.magnetic-btn').forEach(function (btn) {
+          btn.addEventListener('mousemove', function (e) {
+            var rect = btn.getBoundingClientRect();
+            btn.style.transform = 'translate3d(' + ((e.clientX - (rect.left + rect.width / 2)) * 0.22).toFixed(1) + 'px, ' + ((e.clientY - (rect.top + rect.height / 2)) * 0.22).toFixed(1) + 'px, 0)';
+          });
+          btn.addEventListener('mouseleave', function () { btn.style.transform = 'translate3d(0, 0, 0)'; });
+        });
+        document.querySelectorAll('.tilt-card').forEach(function (card) {
+          card.addEventListener('mousemove', function (e) {
+            var rect = card.getBoundingClientRect();
+            var nx = (e.clientX - rect.left) / rect.width - 0.5;
+            var ny = (e.clientY - rect.top) / rect.height - 0.5;
+            card.style.transform = 'perspective(900px) rotateX(' + (-ny * 6).toFixed(2) + 'deg) rotateY(' + (nx * 6).toFixed(2) + 'deg)';
+          });
+          card.addEventListener('mouseleave', function () { card.style.transform = 'perspective(900px) rotateX(0deg) rotateY(0deg)'; });
+        });
+      }
+
+      var headerEl = document.getElementById('site-header');
+      var progressEl = document.getElementById('scroll-progress');
+      var lastScrollY = window.scrollY || 0;
+      function updateHeaderScroll() {
+        var currentY = window.scrollY || 0;
+        var maxScroll = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+        if (progressEl) progressEl.style.transform = 'scaleX(' + Math.min(1, Math.max(0, currentY / maxScroll)).toFixed(4) + ')';
+        if (headerEl && !prefersReducedMotion) {
+          if (currentY > 120 && currentY > lastScrollY + 6) headerEl.classList.add('is-hidden');
+          else if (currentY < lastScrollY - 4 || currentY <= 120) headerEl.classList.remove('is-hidden');
+        }
+        lastScrollY = currentY;
+      }
+      window.addEventListener('scroll', updateHeaderScroll, { passive: true });
+      updateHeaderScroll();
+
+      var filterButtons = document.querySelectorAll('.project-filter-btn');
+      var projectCards = document.querySelectorAll('#projects-grid article[data-category]');
+      function applyProjectFilter(filterKey) {
+        if (!filterKey) filterKey = 'all';
+        projectCards.forEach(function (card) {
+          var cats = (card.getAttribute('data-category') || '').split(/\s+/);
+          card.classList.toggle('hidden', !(filterKey === 'all' || cats.indexOf(filterKey) !== -1));
+        });
+        filterButtons.forEach(function (btn) {
+          var active = btn.getAttribute('data-filter') === filterKey;
+          btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+          btn.classList.toggle('bg-brown', active);
+          btn.classList.toggle('text-on-brown', active);
+          btn.classList.toggle('bg-taupe', !active);
+          btn.classList.toggle('text-on-taupe', !active);
+          btn.classList.toggle('hover:bg-taupe-hover', !active);
+        });
+      }
+      filterButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () { applyProjectFilter(btn.getAttribute('data-filter')); });
+      });
+
+      var params = new URLSearchParams(window.location.search);
+      if (params.get('category')) applyProjectFilter(params.get('category'));
+
+      var PROJECT_DETAILS = {
+        'qanoon-saathi': { title: 'Qanoon Saathi', meta: 'AI Legal Assistant for Pakistan · Sep 2026', arch: 'Scraped 12 government portals, chunked 3,800+ statutes into 118,000+ semantic segments, and combined 384-dim sentence-transformer embeddings with SQLite FTS5 BM25 search behind a multi-stage Groq synthesis pipeline.', outcome: 'Delivers grounded English and Urdu RTL statutory citations while refusing out-of-corpus queries.', tags: ['Python', 'FastAPI', 'SQLite FTS5', 'sentence-transformers', 'Groq'] },
+        'preflearn': { title: 'PrefLearn', meta: 'Self-Improving RLHF Chatbot · Feb – Apr 2026', arch: 'Trained a DistilBERT reward model using Bradley-Terry pairwise ranking loss on human A/B preference votes, then integrated it into a FastAPI inference loop selecting the best of N Llama 3.3 70B candidates.', outcome: 'Continuously aligns response quality with user feedback without full-model fine-tuning.', tags: ['PyTorch', 'Transformers', 'DistilBERT', 'FastAPI', 'Llama 3.3 70B'] },
+        'nexerp': { title: 'NexERP', meta: 'Multi-Tenant SaaS ERP', arch: 'Architected a textile-to-retail multi-tenant ERP with a 46-model Prisma schema, NestJS API modules, and a Next.js 15 frontend with tenant isolation and billing idempotency.', outcome: 'Eliminated duplicate billing edge cases and stabilized multi-tenant data boundaries.', tags: ['NestJS', 'Next.js 15', 'Prisma', 'TypeScript', 'PostgreSQL'] },
+        'clipforge': { title: 'ClipForge', meta: 'AI Video Clipping Pipeline · Jun – Aug 2026', arch: 'Transcribes audio with faster-whisper, identifies high-signal segments via Groq, burns in styled captions and vertical framing with FFmpeg, and publishes to YouTube Shorts.', outcome: 'Turns hours of manual video scrubbing and captioning into a single automated pipeline.', tags: ['Flask', 'faster-whisper', 'Groq', 'FFmpeg', 'YouTube API'] },
+        'jobfinder': { title: 'JobFinder v3.0', meta: 'Async Job Discovery · Jul – Aug 2026', arch: 'Async FastAPI + httpx crawler querying 24 job boards concurrently, deduplicating listings with RapidFuzz fuzzy matching, and ranking role relevance with Groq Llama 3.1.', outcome: 'Completes full 24-board crawls in under 65 seconds and removes 66% of duplicate postings.', tags: ['FastAPI', 'httpx', 'asyncio', 'RapidFuzz', 'Groq'] },
+        'infographic-gen': { title: 'Infographic Gen', meta: 'Chrome Extension · Aug 2026', arch: 'Chrome extension paired with a FastAPI backend: extracts key concepts via Gemini, fetches icons concurrently with asyncio.gather, and composites PNG graphics with Pillow.', outcome: 'Converts dense LinkedIn posts into shareable visual summaries in one click.', tags: ['Chrome Extension', 'Gemini', 'FastAPI', 'asyncio', 'Pillow'] }
+      };
+
+      var projectModal = document.getElementById('project-modal');
+      function openProjectModal(key) {
+        var data = PROJECT_DETAILS[key];
+        if (!data || !projectModal) return;
+        document.getElementById('project-modal-title').textContent = data.title;
+        document.getElementById('project-modal-meta').textContent = data.meta;
+        document.getElementById('project-modal-arch').textContent = data.arch;
+        document.getElementById('project-modal-outcome').textContent = data.outcome;
+        var tagsEl = document.getElementById('project-modal-tags');
+        tagsEl.innerHTML = '';
+        data.tags.forEach(function (t) {
+          var s = document.createElement('span');
+          s.className = 'px-gutter-md py-gutter-xs rounded-full bg-taupe text-on-taupe font-label text-label-sm';
+          s.textContent = t;
+          tagsEl.appendChild(s);
+        });
+        projectModal.classList.remove('hidden');
+        document.body.style.overflow = 'hidden';
+      }
+      function closeProjectModal() {
+        if (projectModal) { projectModal.classList.add('hidden'); document.body.style.overflow = ''; }
+      }
+      document.querySelectorAll('[data-project-detail]').forEach(function (btn) {
+        btn.addEventListener('click', function () { openProjectModal(btn.getAttribute('data-project-detail')); });
+      });
+      document.getElementById('close-project-modal').addEventListener('click', closeProjectModal);
+      document.getElementById('close-project-modal-btn').addEventListener('click', closeProjectModal);
+      projectModal.addEventListener('click', function (e) { if (e.target === projectModal) closeProjectModal(); });
+      document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeProjectModal(); });
+    })();
+  </script>
+
+
+</body></html>
